@@ -15,6 +15,25 @@
   let DATA = null, active = 'all', query = '';
   const SITE = 'https://hklohar.github.io/gamerxtube/';
   const SHARE_TEXT = 'GamerXTube: the 10 best YouTube videos for every trending game, ranked by views, likes and top comments';
+  const twitchRank = g => {
+    if (g.twitch_rank != null) return g.twitch_rank;
+    const m = /Twitch\s*#(\d+)/i.exec(g.why || '');
+    return m ? +m[1] : null;
+  };
+  const steamRank = g => {
+    if (g.steam_rank != null) return g.steam_rank;
+    const m = /Steam(?: most played)?\s*#(\d+)/i.exec(g.why || '');
+    return m ? +m[1] : null;
+  };
+  const sortGames = games => games.slice().sort((a, b) => {
+    const at = twitchRank(a), bt = twitchRank(b);
+    const av = at == null ? 1e9 : at, bv = bt == null ? 1e9 : bt;
+    if (av !== bv) return av - bv;
+    const as = steamRank(a), bs = steamRank(b);
+    const asv = as == null ? 1e9 : as, bsv = bs == null ? 1e9 : bs;
+    if (asv !== bsv) return asv - bsv;
+    return (a.name || '').localeCompare(b.name || '');
+  });
   const vlink = id => SITE + '#v=' + encodeURIComponent(id);
   let toastT;
   function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 1800); }
@@ -81,13 +100,13 @@
   function render() {
     const q = query.trim().toLowerCase();
     let shown = 0;
-    const html = DATA.games.map((g, gi) => {
+    const html = DATA.games.map(g => {
       if (active !== 'all' && g.id !== active) return '';
       const vids = g.videos.map((v, i) => [v, i]).filter(([v]) => !q || q.split(/\s+/).every(t => hay(v, g).includes(t)));
       if (!vids.length) return '';
       shown += vids.length;
       return `<section class="game" id="g-${esc(g.id)}">
-        <div class="game-head"><span class="rank">#${gi+1}</span><h2>${esc(g.name)}</h2><span class="why">Trending: ${esc(g.why)} · top ${g.videos.length} videos, ranked</span></div>
+        <div class="game-head">${(twitchRank(g) != null ? `<span class="rank">#${twitchRank(g)} on Twitch</span>` : (steamRank(g) != null ? `<span class="rank">#${steamRank(g)} on Steam</span>` : ''))}<h2>${esc(g.name)}</h2><span class="why">Trending: ${esc(g.why)} · top ${g.videos.length} videos, ranked</span></div>
         <div class="grid">${vids.map(([v, i]) => card(v, i)).join('')}</div>
       </section>`;
     }).join('');
@@ -170,6 +189,7 @@
 
   fetch('data.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
     DATA = d;
+    d.games = sortGames(d.games || []);
     hero(d.channel);
     chips();
     render();

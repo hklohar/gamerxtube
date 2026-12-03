@@ -36,7 +36,7 @@ main{max-width:1280px;margin:0 auto;padding:14px}
 .game{margin:18px 0 30px}
 .game-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .game-head h2{margin:0;font-size:21px}
-.game-head .rank{font:800 13px ui-monospace,monospace;color:var(--bg);background:var(--lime);border-radius:6px;padding:2px 7px}
+.game-head .rank{font:800 12px ui-monospace,monospace;color:var(--bg);background:var(--lime);border-radius:6px;padding:2px 8px;white-space:nowrap}
 .game-head .why{color:var(--dim);font-size:12.5px;width:100%}
 .grid{display:grid;grid-template-columns:1fr;gap:14px}
 @media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}.rail{grid-auto-columns:46%}}

@@ -7,7 +7,7 @@
 What it does
   1. Featured channel (@ps5gameplaystation453): name, avatar, subscriber count,
      latest uploads and the most viewed of its recent uploads.
-  2. For every game in GAMES: searches YouTube, drops Shorts / reuploads / spam /
+  2. For every game in GAMES (written in Twitch-rank order; games with no Twitch rank go last, then by Steam rank): searches YouTube, drops Shorts / reuploads / spam /
      off-topic results, fetches full metadata for the strongest candidates and
      ranks them by views, likes, like/view ratio, recency and comment activity.
      The top 10 per game (max 2 per channel) get their top comments fetched
@@ -57,6 +57,44 @@ TRENDING_SOURCES = [
     {'name': 'Steam Weekly Top Sellers (current week)', 'url': 'https://store.steampowered.com/charts/topsellers/global/', 'checked': '2026-11-30'},
     {'name': 'Steam Most Played', 'url': 'https://store.steampowered.com/charts/mostplayed', 'checked': '2026-11-30'},
 ]
+
+TWITCH_RE = re.compile(r'Twitch\s*#(\d+)', re.I)
+STEAM_RE = re.compile(r'Steam(?: most played)?\s*#(\d+)', re.I)
+
+
+def parse_ranks(game):
+    """Pull numeric Twitch / Steam ranks from explicit fields or the 'why' text."""
+    why = game.get('why') or ''
+    tw = game.get('twitch_rank')
+    if tw is None:
+        m = TWITCH_RE.search(why)
+        tw = int(m.group(1)) if m else None
+    st = game.get('steam_rank')
+    if st is None:
+        m = STEAM_RE.search(why)
+        st = int(m.group(1)) if m else None
+    return tw, st
+
+
+def sort_games(games):
+    """List games by Twitch rank ascending; no Twitch rank goes last, then by Steam rank."""
+    def key(g):
+        tw, st = parse_ranks(g)
+        return (tw if tw is not None else 10**9, st if st is not None else 10**9, (g.get('name') or '').lower())
+    out = []
+    for g in sorted(games, key=key):
+        tw, st = parse_ranks(g)
+        if tw is not None:
+            g['twitch_rank'] = tw
+        else:
+            g.pop('twitch_rank', None)
+        if st is not None:
+            g['steam_rank'] = st
+        else:
+            g.pop('steam_rank', None)
+        out.append(g)
+    return out
+
 
 SPAM = re.compile(r'(#shorts?\b|\bshorts?\b|free v-?bucks|v-?bucks generator|\bhack(s|ed)?\b|cheat(s|ing)?\b|aimbot|mod ?menu|giveaway|\bglitch\b.*\bmoney\b|money glitch|reupload|re-upload|\bnot mine\b|\bcredit to\b|\bsub ?4 ?sub\b|\bfree skins?\b|\bscam\b|\b(asmr)\b|\bunlock all\b|\bdownload (link|free)\b|\bapk\b|\bmobile\b.*\bdownload\b|\bfake\b)', re.I)
 BAD_COMMENT = re.compile(r'((.)\2{5,}|like this comment|every like|for every like|\blikes? if\b|\binvest(ing)? in this\b|uninstall|\bcrap\b|f\*+|\bshit|\bfuck|https?://|www\.|\.com\b|\bsub(scribe)? to me\b|check (out )?my channel|\bmy channel\b|first!?$|\bwho.s (here|watching) in\b|telegram|whatsapp|\bcrypto\b|@\w+\s*$)', re.I)
@@ -201,7 +239,12 @@ def curate(game):
         rec['score'] = i['_score']
         out.append(rec)
     print('   ', len(cands), 'candidates ->', len(good), 'clean ->', len(out), 'picked', flush=True)
-    g = {k: game[k] for k in ('id', 'name', 'short', 'why')}
+    g = {k: game[k] for k in ('id', 'name', 'short', 'why') if k in game}
+    tw, st = parse_ranks(game)
+    if tw is not None:
+        g['twitch_rank'] = tw
+    if st is not None:
+        g['steam_rank'] = st
     g['queries'] = game['queries']
     g['videos'] = out
     return g
@@ -247,12 +290,24 @@ def main():
         data['channel'] = channel()
     old = {g['id']: g for g in data.get('games', [])}
     games = []
-    for game in GAMES:
+    # Always walk and write games in Twitch-rank order so the site list stays sorted.
+    for game in sort_games(list(GAMES)):
         if only and game['id'] not in only and old.get(game['id']):
-            games.append(old[game['id']])
+            kept = dict(old[game['id']])
+            kept['why'] = game.get('why', kept.get('why'))
+            tw, st = parse_ranks(game)
+            if tw is not None:
+                kept['twitch_rank'] = tw
+            else:
+                kept.pop('twitch_rank', None)
+            if st is not None:
+                kept['steam_rank'] = st
+            else:
+                kept.pop('steam_rank', None)
+            games.append(kept)
             continue
         games.append(curate(game))
-    data['games'] = games
+    data['games'] = sort_games(games)
     data['trending_sources'] = TRENDING_SOURCES
     data['generated'] = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     data['method'] = ('yt-dlp search + metadata; Shorts (<2 min), live/upcoming, reuploads, spam and off-topic titles removed; '

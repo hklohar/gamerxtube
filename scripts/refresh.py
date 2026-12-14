@@ -24,38 +24,40 @@ CHANNEL = 'https://www.youtube.com/@ps5gameplaystation453'
 PER_GAME = 10
 WORKERS = 6
 
-# Trending games (chosen 2026-11-30). Sources: TwitchTracker most watched games, last 7 days (twitchtracker.com/games;
-# non-game categories like Just Chatting skipped) and Steam Weekly Top Sellers (current week)
-# (store.steampowered.com/charts/topsellers/global/) + Steam Most Played.
+# Trending games (chosen 2026-12-14). Sources: TwitchTracker most watched games, last 7 days (twitchtracker.com/games;
+# non-game categories like Just Chatting and The Game Awards skipped) and Steam Weekly Top Sellers (week of Dec 1-8, 2026,
+# the latest published) (store.steampowered.com/charts/topsellers/global/) + Steam Most Played.
+# Ranks are TwitchTracker's overall chart positions (including non-game categories).
 GAMES = [
-    {'id': 'lol', 'name': 'League of Legends', 'short': 'LoL', 'why': 'Twitch #5 (68k avg)',
-     'queries': ['League of Legends gameplay', 'League of Legends best plays 2026', 'League of Legends highlights'], 'match': [r'league of legends', r'\blol\b', r'\bworlds\b', r'\blck\b', r'faker'],
-     'exclude': r'wild rift|music video|\bft\.|cinematic|\bsong\b|arcane'},
-    {'id': 'cs2', 'name': 'Counter-Strike 2', 'short': 'CS2', 'why': 'Twitch #4 (71k avg) · Steam most played #1',
+    {'id': 'gta6', 'name': 'Grand Theft Auto VI', 'short': 'GTA VI', 'why': 'Twitch #2 (95k avg viewers, last 7 days; #1 among games)',
+     'queries': ['GTA 6 gameplay', 'GTA VI best moments', 'GTA 6 highlights'], 'match': [r'gta ?(6|vi)\b', r'grand theft auto (6|vi)\b']},
+    {'id': 'poe2', 'name': 'Path of Exile 2', 'short': 'PoE 2', 'why': 'Twitch #3 (94k avg) · Steam most played #4',
+     'queries': ['Path of Exile 2 gameplay', 'Path of Exile 2 best builds 2026', 'Path of Exile 2 highlights'], 'match': [r'path of exile 2', r'\bpoe ?2\b'],
+     'exclude': r'cinematic|\bsong\b|soundtrack|trailer reaction'},
+    {'id': 'cs2', 'name': 'Counter-Strike 2', 'short': 'CS2', 'why': 'Twitch #4 (94k avg) · Steam most played #1',
      'queries': ['Counter-Strike 2 highlights', 'CS2 best plays 2026', 'CS2 gameplay'], 'match': [r'counter[- ]?strike', r'\bcs2\b', r'\bcs ?go\b', r'\bcs\b']},
-    {'id': 'gtav', 'name': 'Grand Theft Auto V', 'short': 'GTA V', 'why': 'Twitch #10 (31k avg)',
-     'queries': ['GTA 5 gameplay', 'GTA V best moments', 'GTA 5 RP 2026'], 'match': [r'\bgta\b', r'grand theft auto']},
-    {'id': 'valorant', 'name': 'VALORANT', 'short': 'VALORANT', 'why': 'Twitch #7 (39k avg)',
-     'queries': ['Valorant highlights', 'Valorant best plays 2026', 'Valorant gameplay'], 'match': [r'valorant', r'\bvct\b']},
-    {'id': 'dota2', 'name': 'Dota 2', 'short': 'Dota 2', 'why': 'Twitch #6 (61k avg) · Steam most played #3',
-     'queries': ['Dota 2 highlights', 'Dota 2 best plays 2026', 'Dota 2 gameplay'], 'match': [r'\bdota\b']},
-    {'id': 'fortnite', 'name': 'Fortnite', 'short': 'Fortnite', 'why': 'Twitch #9 (34k avg)',
-     'queries': ['Fortnite gameplay', 'Fortnite best moments 2026', 'Fortnite chapter'], 'match': [r'fortnite']},
-    {'id': 'wow', 'name': 'World of Warcraft', 'short': 'WoW', 'why': 'Twitch #3 (81k avg)',
+    {'id': 'wow', 'name': 'World of Warcraft', 'short': 'WoW', 'why': 'Twitch #5 (87k avg)',
      'queries': ['World of Warcraft gameplay', 'World of Warcraft best moments 2026', 'World of Warcraft raid'], 'match': [r'world of warcraft', r'\bwow\b'],
      'exclude': r'wow!|\bwow\b (so|that|what)|mobile'},
-    {'id': 'gta6', 'name': 'Grand Theft Auto VI', 'short': 'GTA VI', 'why': 'Twitch #1 (417k avg viewers, last 7 days)',
-     'queries': ['GTA 6 gameplay', 'GTA VI best moments', 'GTA 6 highlights'], 'match': [r'gta ?(6|vi)\b', r'grand theft auto (6|vi)\b']},
-    {'id': 'robrun', 'name': 'ROB RUN', 'short': 'ROB RUN', 'why': 'Twitch #8 (38k avg)',
+    {'id': 'lol', 'name': 'League of Legends', 'short': 'LoL', 'why': 'Twitch #6 (77k avg)',
+     'queries': ['League of Legends gameplay', 'League of Legends best plays 2026', 'League of Legends highlights'], 'match': [r'league of legends', r'\blol\b', r'\bworlds\b', r'\blck\b', r'faker'],
+     'exclude': r'wild rift|music video|\bft\.|cinematic|\bsong\b|arcane'},
+    {'id': 'fortnite', 'name': 'Fortnite', 'short': 'Fortnite', 'why': 'Twitch #8 (58k avg)',
+     'queries': ['Fortnite gameplay', 'Fortnite best moments 2026', 'Fortnite chapter'], 'match': [r'fortnite']},
+    {'id': 'dota2', 'name': 'Dota 2', 'short': 'Dota 2', 'why': 'Twitch #9 (55k avg) · Steam most played #3',
+     'queries': ['Dota 2 highlights', 'Dota 2 best plays 2026', 'Dota 2 gameplay'], 'match': [r'\bdota\b']},
+    {'id': 'valorant', 'name': 'VALORANT', 'short': 'VALORANT', 'why': 'Twitch #10 (52k avg)',
+     'queries': ['Valorant highlights', 'Valorant best plays 2026', 'Valorant gameplay'], 'match': [r'valorant', r'\bvct\b']},
+    {'id': 'gtav', 'name': 'Grand Theft Auto V', 'short': 'GTA V', 'why': 'Twitch #11 (51k avg)',
+     'queries': ['GTA 5 gameplay', 'GTA V best moments', 'GTA 5 RP 2026'], 'match': [r'\bgta\b', r'grand theft auto'],
+     'exclude': r'^(?!.*(?:gta\s*(?:5|v)\b|grand theft auto\s*(?:5|v)\b)).*(?:gta\s*(?:6|vi)\b|grand theft auto\s*(?:6|vi)\b)'},
+    {'id': 'robrun', 'name': 'ROB RUN', 'short': 'ROB RUN', 'why': 'Twitch #12 (42k avg) · Steam most played #5 · Steam weekly top sellers #3',
      'queries': ['ROB RUN gameplay', 'ROB RUN best moments', 'ROB RUN highlights'], 'match': [r'rob ?run']},
-    {'id': 'minecraft', 'name': 'Minecraft', 'short': 'Minecraft', 'why': 'Twitch #12 (26k avg; #10 among games)',
-     'queries': ['Minecraft gameplay', 'Minecraft best moments 2026', 'Minecraft highlights'], 'match': [r'minecraft'],
-     'exclude': r'bedrock addon|mod showcase|texture pack download|apk'},
 ]
 TRENDING_SOURCES = [
-    {'name': 'TwitchTracker: most watched games on Twitch, last 7 days', 'url': 'https://twitchtracker.com/games', 'checked': '2026-11-30'},
-    {'name': 'Steam Weekly Top Sellers (current week)', 'url': 'https://store.steampowered.com/charts/topsellers/global/', 'checked': '2026-11-30'},
-    {'name': 'Steam Most Played', 'url': 'https://store.steampowered.com/charts/mostplayed', 'checked': '2026-11-30'},
+    {'name': 'TwitchTracker: most watched games on Twitch, last 7 days', 'url': 'https://twitchtracker.com/games', 'checked': '2026-12-14'},
+    {'name': 'Steam Weekly Top Sellers (week of Dec 1-8, 2026)', 'url': 'https://store.steampowered.com/charts/topsellers/global/', 'checked': '2026-12-14'},
+    {'name': 'Steam Most Played', 'url': 'https://store.steampowered.com/charts/mostplayed', 'checked': '2026-12-14'},
 ]
 
 TWITCH_RE = re.compile(r'Twitch\s*#(\d+)', re.I)

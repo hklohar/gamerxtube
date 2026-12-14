@@ -14,7 +14,7 @@
     "channel": "GamingStation",
     "channel_url": "https://www.youtube.com/channel/UCA4FLZONf5zhZzvevnjF8yw",
     "channel_handle": "@ps5gameplaystation453",
-    "views": 1,
+    "views": 2,
     "comments": 0,
     "uploaded": "2026-11-14",
     "duration": 900,
@@ -60,7 +60,7 @@
     "channel": "GamingStation",
     "channel_url": "https://www.youtube.com/channel/UCA4FLZONf5zhZzvevnjF8yw",
     "channel_handle": "@ps5gameplaystation453",
-    "views": 4,
+    "views": 5,
     "likes": 1,
     "comments": 0,
     "uploaded": "2026-04-19",
@@ -92,7 +92,7 @@
     "channel": "GamingStation",
     "channel_url": "https://www.youtube.com/channel/UCA4FLZONf5zhZzvevnjF8yw",
     "channel_handle": "@ps5gameplaystation453",
-    "views": 145,
+    "views": 149,
     "likes": 2,
     "comments": 0,
     "uploaded": "2024-06-25",
@@ -172,8 +172,8 @@
    "id": "gta6",
    "name": "Grand Theft Auto VI",
    "short": "GTA VI",
-   "why": "Twitch #1 (417k avg viewers, last 7 days)",
-   "twitch_rank": 1,
+   "why": "Twitch #2 (95k avg viewers, last 7 days; #1 among games)",
+   "twitch_rank": 2,
    "queries": [
     "GTA 6 gameplay",
     "GTA VI best moments",
@@ -186,8 +186,8 @@
      "channel": "MrBeast Gaming",
      "channel_url": "https://www.youtube.com/channel/UCIPPMRA040LQr5QPyJEbmXA",
      "channel_handle": "@MrBeastGaming",
-     "views": 81336040,
-     "likes": 823427,
+     "views": 93554638,
+     "likes": 878991,
      "comments": 40,
      "uploaded": "2026-11-19",
      "duration": 1821,
@@ -195,66 +195,28 @@
      "top_comment": {
       "text": "Jimmy got GTA 6 before the release",
       "author": "@MrShark6000",
-      "likes": 27000
+      "likes": 28000
      },
-     "score": 19.404
+     "score": 19.326
     },
     {
-     "id": "QQV-0OUGxGs",
-     "title": "Whatever You Steal in GTA 6, You Keep!",
+     "id": "YJ6MBae2ODE",
+     "title": "GTA 6 Without Breaking Any Laws!",
      "channel": "MrBeast Gaming",
      "channel_url": "https://www.youtube.com/channel/UCIPPMRA040LQr5QPyJEbmXA",
      "channel_handle": "@MrBeastGaming",
-     "views": 67845533,
-     "likes": 622439,
+     "views": 63557056,
+     "likes": 581322,
      "comments": 40,
-     "uploaded": "2026-11-20",
-     "duration": 1285,
-     "thumb": "https://i.ytimg.com/vi/QQV-0OUGxGs/hqdefault.jpg",
+     "uploaded": "2026-12-05",
+     "duration": 2553,
+     "thumb": "https://i.ytimg.com/vi/YJ6MBae2ODE/hqdefault.jpg",
      "top_comment": {
-      "text": "Mr Beast got a heart attack when he saw the bank has 100k",
-      "author": "@HujjatMir",
-      "likes": 16000
+      "text": "If $1,000 is to be deducted from him for doing something illegal, why doesn't he just go to a bank, steal $20,000, and pay the $1,000?",
+      "author": "@211asadov",
+      "likes": 21000
      },
-     "score": 19.126
-    },
-    {
-     "id": "umDq3LY7sFA",
-     "title": "GTA 6 #2",
-     "channel": "CoryxKenshin",
-     "channel_url": "https://www.youtube.com/channel/UCiYcA0gJzg855iSKMrX3oHg",
-     "channel_handle": "@CoryxKenshin",
-     "views": 6771555,
-     "likes": 332888,
-     "comments": 40,
-     "uploaded": "2026-11-24",
-     "duration": 5677,
-     "thumb": "https://i.ytimg.com/vi/umDq3LY7sFA/hqdefault.jpg",
-     "top_comment": {
-      "text": "Low-key didn’t think he would do part 2 until a month later lol 😭",
-      "author": "@1TAKESKY",
-      "likes": 35000
-     },
-     "score": 18.947
-    },
-    {
-     "id": "vmUzrN1S4aY",
-     "title": "SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6",
-     "channel": "Techno Gamerz",
-     "channel_url": "https://www.youtube.com/channel/UCX8pnu3DYUnx8qy8V_c6oHg",
-     "channel_handle": "@TechnoGamerzOfficial",
-     "views": 8143731,
-     "likes": 209117,
-     "comments": 40,
-     "uploaded": "2026-11-28",
-     "duration": 4465,
-     "thumb": "https://i.ytimg.com/vi/vmUzrN1S4aY/hqdefault.jpg",
-     "top_comment": {
-      "text": "I am first ❤🔥🔥 Without uploading 😅🤣",
-      "author": "@Shivam_Sah77",
-      "likes": 3400
-     },
-     "score": 18.136
+     "score": 19.129
     },
     {
      "id": "rQLEb0W7REo",
@@ -262,8 +224,8 @@
      "channel": "theRadBrad",
      "channel_url": "https://www.youtube.com/channel/UCpqXJOEqGS-TCnazcHCo0rA",
      "channel_handle": "@theRadBrad",
-     "views": 10729684,
-     "likes": 208507,
+     "views": 11292194,
+     "likes": 213083,
      "comments": 40,
      "uploaded": "2026-11-18",
      "duration": 4043,
@@ -271,104 +233,533 @@
      "top_comment": {
       "text": "13 years and we still here. RIP to all the homies who didn't make it to see this day.",
       "author": "@ÃTHãr_44",
-      "likes": 16000
+      "likes": 17000
      },
-     "score": 17.997
+     "score": 17.855
     },
     {
-     "id": "NBV_oeNEaxw",
-     "title": "GTA 6 User Reviews Are Finally Out..",
-     "channel": "Asmongold Clips",
-     "channel_url": "https://www.youtube.com/channel/UCMwJJL5FJFuTRT55ksbQ4GQ",
-     "channel_handle": "@AsmongoldClips",
-     "views": 5119273,
-     "likes": 147979,
+     "id": "NwQKirh2dxE",
+     "title": "Testing Everything In GTA 6",
+     "channel": "LazarBeam",
+     "channel_url": "https://www.youtube.com/channel/UCw1SQ6QRRtfAhrN_cjkrOgA",
+     "channel_handle": "@LazarBeam",
+     "views": 12206159,
+     "likes": 138252,
      "comments": 40,
      "uploaded": "2026-11-20",
-     "duration": 217,
-     "thumb": "https://i.ytimg.com/vi/NBV_oeNEaxw/hqdefault.jpg",
+     "duration": 841,
+     "thumb": "https://i.ytimg.com/vi/NwQKirh2dxE/hqdefault.jpg",
      "top_comment": {
-      "text": "The fact GTA 6 was nominated for GOTY before release is insane",
-      "author": "@HeisenbergFam",
-      "likes": 15000
+      "text": "GTA 6 Meme Olympics when??",
+      "author": "@Ajax64",
+      "likes": 11000
      },
-     "score": 17.797
+     "score": 17.25
     },
     {
-     "id": "YDNs_sPEcJc",
-     "title": "GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K PS5 PRO] - No Commentary",
-     "channel": "MKIceAndFire",
-     "channel_url": "https://www.youtube.com/channel/UC1bwliGvJogr7cWK0nT2Eag",
-     "channel_handle": "@MKIceAndFire",
-     "views": 13506263,
-     "likes": 114904,
+     "id": "AIvSTjArIZo",
+     "title": "Do GTA 6 NPCs Actually Have Lives?",
+     "channel": "Sonny Evans",
+     "channel_url": "https://www.youtube.com/channel/UCn4JrFLNPAXRd9Tpk7DcsLA",
+     "channel_handle": "@SonnyFnEvans",
+     "views": 7261057,
+     "likes": 93923,
      "comments": 40,
-     "uploaded": "2026-11-18",
-     "duration": 15655,
-     "thumb": "https://i.ytimg.com/vi/YDNs_sPEcJc/hqdefault.jpg",
+     "uploaded": "2026-11-19",
+     "duration": 626,
+     "thumb": "https://i.ytimg.com/vi/AIvSTjArIZo/hqdefault.jpg",
      "top_comment": {
-      "text": "One last meme - We got a gta 6 walkthrough before gta 6 release 😂",
-      "author": "@vitoScaletta0",
-      "likes": 22000
-     },
-     "score": 17.493
-    },
-    {
-     "id": "Bhti3dZCtXM",
-     "title": "Does GTA 6 Live Up to the Hype",
-     "channel": "penguinz0",
-     "channel_url": "https://www.youtube.com/channel/UCq6VFHwMzcMXbuKyG7SQYIg",
-     "channel_handle": "@penguinz0",
-     "views": 5241609,
-     "likes": 102052,
-     "comments": 40,
-     "uploaded": "2026-11-20",
-     "duration": 1395,
-     "thumb": "https://i.ytimg.com/vi/Bhti3dZCtXM/hqdefault.jpg",
-     "top_comment": {
-      "text": "Florida man reviews Florida man simulator 2026",
-      "author": "@darnit2020",
+      "text": "I'm poor so I can't afford GTA 6 so I do this in real life.",
+      "author": "@123j4j",
       "likes": 37000
      },
-     "score": 17.364
+     "score": 16.993
     },
     {
-     "id": "uZGnqBLC60Y",
-     "title": "IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1",
-     "channel": "jacksepticeye",
-     "channel_url": "https://www.youtube.com/channel/UCYzPXprvl5Y-Sf0g4vX-m6g",
-     "channel_handle": "@jacksepticeye",
-     "views": 5890462,
-     "likes": 117720,
+     "id": "6E2cBXFCDyQ",
+     "title": "GTA 6 - Stealing a Jet From the Military Base",
+     "channel": "TmarTn2",
+     "channel_url": "https://www.youtube.com/channel/UC36MGPfPwOWafAXauiV4LdA",
+     "channel_handle": "@TmarTn2",
+     "views": 13654544,
+     "likes": 75333,
      "comments": 40,
      "uploaded": "2026-11-18",
-     "duration": 10485,
-     "thumb": "https://i.ytimg.com/vi/uZGnqBLC60Y/hqdefault.jpg",
+     "duration": 797,
+     "thumb": "https://i.ytimg.com/vi/6E2cBXFCDyQ/hqdefault.jpg",
      "top_comment": {
-      "text": "A moment of silence for our bros who didn't make it to this moment.",
-      "author": "@randombaldguy4771",
-      "likes": 20000
+      "text": "The military base security needs a serious staff meeting 😂",
+      "author": "@ZORO1111-y5f",
+      "likes": 6100
      },
-     "score": 17.358
+     "score": 16.856
     },
     {
-     "id": "Yb9r-EMxrbw",
-     "title": "Grand Theft Auto VI is Full of Things You’d Never Notice",
-     "channel": "Any Austin",
-     "channel_url": "https://www.youtube.com/channel/UCH_7doiCkWeq0v3ycWE5lDw",
-     "channel_handle": "@any_austin",
-     "views": 4134158,
-     "likes": 107147,
+     "id": "1yBSK22csvI",
+     "title": "GTA 6: 10 Things The Game DOESN'T TELL YOU",
+     "channel": "gameranx",
+     "channel_url": "https://www.youtube.com/channel/UCNvzD7Z-g64bPXxGzaQaa4g",
+     "channel_handle": "@gameranxTV",
+     "views": 3719023,
+     "likes": 42002,
      "comments": 40,
-     "uploaded": "2026-11-24",
-     "duration": 920,
-     "thumb": "https://i.ytimg.com/vi/Yb9r-EMxrbw/hqdefault.jpg",
+     "uploaded": "2026-11-19",
+     "duration": 1258,
+     "thumb": "https://i.ytimg.com/vi/1yBSK22csvI/hqdefault.jpg",
      "top_comment": {
-      "text": "This game is gonna keep the Any Austin Industrial Complex going for years 😭",
-      "author": "@natekiellach2940",
-      "likes": 23000
+      "text": "I love how sometimes ill be walking and ill randomly hop because of classic gta muscle memory",
+      "author": "@le_epic_clip_farm",
+      "likes": 8300
      },
-     "score": 17.346
+     "score": 16.181
+    },
+    {
+     "id": "RKHyVcR0aZc",
+     "title": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
+     "channel": "Nemsk",
+     "channel_url": "https://www.youtube.com/channel/UC9q7SVpXWT-ARQQreqyqRug",
+     "channel_handle": "@Nemsk",
+     "views": 4078489,
+     "likes": 40755,
+     "comments": 40,
+     "uploaded": "2026-11-20",
+     "duration": 949,
+     "thumb": "https://i.ytimg.com/vi/RKHyVcR0aZc/hqdefault.jpg",
+     "top_comment": {
+      "text": "This is actually incredible that they don't know your location and are storming the store you've already left.",
+      "author": "@Frugustin",
+      "likes": 6900
+     },
+     "score": 16.084
+    },
+    {
+     "id": "1zPmx7bfpdQ",
+     "title": "Meet the Smartest Player in GTA 6!",
+     "channel": "Swagg",
+     "channel_url": "https://www.youtube.com/channel/UCW1CGYCjfKhNLGp_Os1g_Pg",
+     "channel_handle": "@Swagg",
+     "views": 3463420,
+     "likes": 39216,
+     "uploaded": "2026-11-29",
+     "duration": 1567,
+     "thumb": "https://i.ytimg.com/vi/1zPmx7bfpdQ/hqdefault.jpg",
+     "top_comment": {
+      "text": "So much fun, thanks for having me! 🙏❤️",
+      "author": "@Nemsk",
+      "likes": 2000
+     },
+     "score": 16.077
+    },
+    {
+     "id": "ENVC5G6A4mY",
+     "title": "I Breached The Prison UNDETECTED in GTA 6...",
+     "channel": "HJDoogan",
+     "channel_url": "https://www.youtube.com/channel/UCh37exjsK8dS54bsm3iUxPg",
+     "channel_handle": "@HJDoogan",
+     "views": 4641757,
+     "likes": 29170,
+     "comments": 40,
+     "uploaded": "2026-12-07",
+     "duration": 1499,
+     "thumb": "https://i.ytimg.com/vi/ENVC5G6A4mY/hqdefault.jpg",
+     "top_comment": {
+      "text": "What next? Undetected entering Area 51 irl",
+      "author": "@KlK-22",
+      "likes": 674
+     },
+     "score": 16.048
+    }
+   ]
+  },
+  {
+   "id": "poe2",
+   "name": "Path of Exile 2",
+   "short": "PoE 2",
+   "why": "Twitch #3 (94k avg) · Steam most played #4",
+   "twitch_rank": 3,
+   "steam_rank": 4,
+   "queries": [
+    "Path of Exile 2 gameplay",
+    "Path of Exile 2 best builds 2026",
+    "Path of Exile 2 highlights"
+   ],
+   "videos": [
+    {
+     "id": "BQlO05A7m54",
+     "title": "I Played Path of Exile 2 at Launch",
+     "channel": "Asmongold TV  ",
+     "channel_url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
+     "channel_handle": "@AsmonTV",
+     "views": 1107789,
+     "likes": 21642,
+     "comments": 40,
+     "uploaded": "2026-12-12",
+     "duration": 29438,
+     "thumb": "https://i.ytimg.com/vi/BQlO05A7m54/hqdefault.jpg",
+     "top_comment": {
+      "text": "How GGG looks at their resident roach:",
+      "author": "@AnOwlfie",
+      "likes": 938
+     },
+     "score": 15.645
+    },
+    {
+     "id": "XdfmZydfO0Y",
+     "title": "Path of Exile 2: The Infiltrator Ascendancy Showcase",
+     "channel": "Path of Exile",
+     "channel_url": "https://www.youtube.com/channel/UCA7X5unt1JrIiVReQDUbl_A",
+     "channel_handle": "@playpathofexile",
+     "views": 1427419,
+     "likes": 17757,
+     "comments": 40,
+     "uploaded": "2026-12-02",
+     "duration": 240,
+     "thumb": "https://i.ytimg.com/vi/XdfmZydfO0Y/hqdefault.jpg",
+     "top_comment": {
+      "text": "You had me at path",
+      "author": "@ATA-V",
+      "likes": 2600
+     },
+     "score": 15.353
+    },
+    {
+     "id": "Tx7VaE47_Rc",
+     "title": "Path of Exile 2: The Assassin Ascendancy",
+     "channel": "Path of Exile",
+     "channel_url": "https://www.youtube.com/channel/UCA7X5unt1JrIiVReQDUbl_A",
+     "channel_handle": "@playpathofexile",
+     "views": 663026,
+     "likes": 13684,
+     "uploaded": "2026-12-10",
+     "duration": 234,
+     "thumb": "https://i.ytimg.com/vi/Tx7VaE47_Rc/hqdefault.jpg",
+     "score": 15.164
+    },
+    {
+     "id": "tpc3kYLVTns",
+     "title": "Best PoE 2 1.0 Class for Busy Dads (All 10 Classes & 26 Ascendancies)",
+     "channel": "Nova Gaming",
+     "channel_url": "https://www.youtube.com/channel/UCdGMqdnkPOOvy1r6vqkow7g",
+     "channel_handle": "@NovaGamingX4",
+     "views": 979622,
+     "likes": 10565,
+     "uploaded": "2026-12-06",
+     "duration": 1055,
+     "thumb": "https://i.ytimg.com/vi/tpc3kYLVTns/hqdefault.jpg",
+     "score": 14.838
+    },
+    {
+     "id": "pIQKFrvx2jc",
+     "title": "Path of Exile 2 1.0 - 10 BIGGEST CHANGES",
+     "channel": "gameranx",
+     "channel_url": "https://www.youtube.com/channel/UCNvzD7Z-g64bPXxGzaQaa4g",
+     "channel_handle": "@gameranxTV",
+     "views": 670773,
+     "likes": 5712,
+     "comments": 40,
+     "uploaded": "2026-12-05",
+     "duration": 779,
+     "thumb": "https://i.ytimg.com/vi/pIQKFrvx2jc/hqdefault.jpg",
+     "top_comment": {
+      "text": "This is my GTA 6. Impossibly excited.",
+      "author": "@KiingMerci",
+      "likes": 932
+     },
+     "score": 14.294
+    },
+    {
+     "id": "2KAF4Pg7MzI",
+     "title": "Forget Cyclone, Perforate Is OP: Bleed Duelist Act 1 to 6",
+     "channel": "P4wnyhof",
+     "channel_url": "https://www.youtube.com/channel/UCni5pNpPYvejsMn1yWDsMNA",
+     "channel_handle": "@P4wnyhof",
+     "views": 516557,
+     "likes": 5321,
+     "uploaded": "2026-12-12",
+     "duration": 1411,
+     "thumb": "https://i.ytimg.com/vi/2KAF4Pg7MzI/hqdefault.jpg",
+     "score": 14.289
+    },
+    {
+     "id": "qTfJ8jgkcMs",
+     "title": "Path of Exile 2 Beginner's Guide",
+     "channel": "Raxxanterax",
+     "channel_url": "https://www.youtube.com/channel/UCs20qCPrd1AXRviSTdVCoAg",
+     "channel_handle": "@Raxxanterax",
+     "views": 316352,
+     "likes": 6264,
+     "comments": 40,
+     "uploaded": "2026-12-03",
+     "duration": 4418,
+     "thumb": "https://i.ytimg.com/vi/qTfJ8jgkcMs/hqdefault.jpg",
+     "top_comment": {
+      "text": "600hrs in and immediately clicked on this because Rax is the man. You’re the first content creator I started watching when I first began poe2. Have a great 1.0 everyone!!",
+      "author": "@Resistant.Oyster",
+      "likes": 421
+     },
+     "score": 14.229
+    },
+    {
+     "id": "fJQnG0HP9vQ",
+     "title": "1.0 League Start Tier List, Going over The Best Starters - Path of exile 2",
+     "channel": "Fubgun",
+     "channel_url": "https://www.youtube.com/channel/UCPC9EGNDaVOJJyavLfVQpZg",
+     "channel_handle": "@Fubgun",
+     "views": 859466,
+     "likes": 4311,
+     "comments": 40,
+     "uploaded": "2026-12-10",
+     "duration": 992,
+     "thumb": "https://i.ytimg.com/vi/fJQnG0HP9vQ/hqdefault.jpg",
+     "top_comment": {
+      "text": "Hey fub, guys here",
+      "author": "@thelifenjoyerr",
+      "likes": 419
+     },
+     "score": 14.154
+    },
+    {
+     "id": "ZCPDaQFc4lU",
+     "title": "12 Best Starter Builds for Busy Dads (POE 2 1.0 Launch)",
+     "channel": "Nova Gaming",
+     "channel_url": "https://www.youtube.com/channel/UCdGMqdnkPOOvy1r6vqkow7g",
+     "channel_handle": "@NovaGamingX4",
+     "views": 521320,
+     "likes": 5221,
+     "comments": 40,
+     "uploaded": "2026-12-10",
+     "duration": 867,
+     "thumb": "https://i.ytimg.com/vi/ZCPDaQFc4lU/hqdefault.jpg",
+     "top_comment": {
+      "text": "Being honest, id rather watch these videos with stutters, mispronounciations and erros than AI voice overs any day. Damn great vid man.",
+      "author": "@Gloom_YT",
+      "likes": 1100
+     },
+     "score": 14.146
+    },
+    {
+     "id": "XUIGGkWFEbI",
+     "title": "My 2 Button Master at Arms Duelist League Starter - PoE 2 1.0",
+     "channel": "P4wnyhof",
+     "channel_url": "https://www.youtube.com/channel/UCni5pNpPYvejsMn1yWDsMNA",
+     "channel_handle": "@P4wnyhof",
+     "views": 462755,
+     "likes": 4473,
+     "comments": 40,
+     "uploaded": "2026-12-11",
+     "duration": 724,
+     "thumb": "https://i.ytimg.com/vi/XUIGGkWFEbI/hqdefault.jpg",
+     "top_comment": {
+      "text": "Got to say the info graphics explaining the skills is a beautiful touch. Well done",
+      "author": "@smoozster",
+      "likes": 231
+     },
+     "score": 14.061
+    }
+   ]
+  },
+  {
+   "id": "cs2",
+   "name": "Counter-Strike 2",
+   "short": "CS2",
+   "why": "Twitch #4 (94k avg) · Steam most played #1",
+   "twitch_rank": 4,
+   "steam_rank": 1,
+   "queries": [
+    "Counter-Strike 2 highlights",
+    "CS2 best plays 2026",
+    "CS2 gameplay"
+   ],
+   "videos": [
+    {
+     "id": "0S0iujck9g0",
+     "title": "CS2 IS BACK!",
+     "channel": "ohnepixel raw",
+     "channel_url": "https://www.youtube.com/channel/UCWX7tzz1JJVc2Usx0BRn1Cg",
+     "channel_handle": "@ohnepixelraw",
+     "views": 678204,
+     "likes": 7496,
+     "comments": 40,
+     "uploaded": "2026-12-08",
+     "duration": 1334,
+     "thumb": "https://i.ytimg.com/vi/0S0iujck9g0/hqdefault.jpg",
+     "top_comment": {
+      "text": "Saying \"do i still got it?\" assumes that Ohne at one point in time, in fact \"had it\"..",
+      "author": "@Nikolai-pf1dm",
+      "likes": 1700
+     },
+     "score": 14.438
+    },
+    {
+     "id": "OkNShuUx_Qw",
+     "title": "CS2 REWIND 2025",
+     "channel": "Virre CS2",
+     "channel_url": "https://www.youtube.com/channel/UCC6CbMzckAgAz-8MVul2IPA",
+     "channel_handle": "@VirreCSGO",
+     "views": 686131,
+     "likes": 38234,
+     "comments": 40,
+     "uploaded": "2025-12-29",
+     "duration": 1684,
+     "thumb": "https://i.ytimg.com/vi/OkNShuUx_Qw/hqdefault.jpg",
+     "top_comment": {
+      "text": "you never fail to deliver",
+      "author": "@FURI",
+      "likes": 1700
+     },
+     "score": 14.35
+    },
+    {
+     "id": "jqYCkKSDGt0",
+     "title": "QUARTER-FINALS! FURIA vs Spirit - HIGHLIGHTS - PGL Major Singapore 2026 - Playoffs | CS2",
+     "channel": "PGL Counter-Strike Highlights",
+     "channel_url": "https://www.youtube.com/channel/UC3y-TwdfrUfm7Iindvvxsjg",
+     "channel_handle": "@Counter_Strike_Highlights",
+     "views": 531326,
+     "likes": 3900,
+     "comments": 40,
+     "uploaded": "2026-12-11",
+     "duration": 3706,
+     "thumb": "https://i.ytimg.com/vi/jqYCkKSDGt0/hqdefault.jpg",
+     "top_comment": {
+      "text": "bloody hell, fallen 1.34 rating in major, never mess with oldman, hes in goat convo now",
+      "author": "@isabelacbarbieri8758",
+      "likes": 849
+     },
+     "score": 14.01
+    },
+    {
+     "id": "ppBbZ6dP-vw",
+     "title": "IEM COLOGNE MAJOR 2026 - CS2 Fragmovie",
+     "channel": "Virre CS2",
+     "channel_url": "https://www.youtube.com/channel/UCC6CbMzckAgAz-8MVul2IPA",
+     "channel_handle": "@VirreCSGO",
+     "views": 280911,
+     "likes": 13074,
+     "comments": 40,
+     "uploaded": "2026-06-23",
+     "duration": 1274,
+     "thumb": "https://i.ytimg.com/vi/ppBbZ6dP-vw/hqdefault.jpg",
+     "top_comment": {
+      "text": "The craziest Major since CS2 I believe, fabulous highlights, exciting playoffs, and Niko finally gets his Major champion",
+      "author": "@IcyShriwber27",
+      "likes": 1400
+     },
+     "score": 13.855
+    },
+    {
+     "id": "Qri_SDpx2gc",
+     "title": "GRAND FINAL! NAVI vs FURIA - HIGHLIGHTS - PGL Major Singapore 2026 - Playoffs | CS2",
+     "channel": "PGL Counter-Strike Highlights",
+     "channel_url": "https://www.youtube.com/channel/UC3y-TwdfrUfm7Iindvvxsjg",
+     "channel_handle": "@Counter_Strike_Highlights",
+     "views": 356517,
+     "likes": 3410,
+     "comments": 40,
+     "uploaded": "2026-12-13",
+     "duration": 5799,
+     "thumb": "https://i.ytimg.com/vi/Qri_SDpx2gc/hqdefault.jpg",
+     "top_comment": {
+      "text": "FalleN rookie of the year🎉🎉🎉",
+      "author": "@samrojas5805",
+      "likes": 897
+     },
+     "score": 13.833
+    },
+    {
+     "id": "P9Z-_7au8rQ",
+     "title": "CS2 Is Finally Better Than CS:GO",
+     "channel": "ohnepixel raw",
+     "channel_url": "https://www.youtube.com/channel/UCWX7tzz1JJVc2Usx0BRn1Cg",
+     "channel_handle": "@ohnepixelraw",
+     "views": 637987,
+     "likes": 7050,
+     "comments": 40,
+     "uploaded": "2026-10-06",
+     "duration": 1625,
+     "thumb": "https://i.ytimg.com/vi/P9Z-_7au8rQ/hqdefault.jpg",
+     "top_comment": {
+      "text": "finally a cs video since 1945 🥀✌",
+      "author": "@GigaChad-i9p9n",
+      "likes": 1400
+     },
+     "score": 13.707
+    },
+    {
+     "id": "cxQWvIJyVlY",
+     "title": "donk (34-11) 5513 ELO - FACEIT TOP #1 | CS2 DEMO POV + VOICECOMMS",
+     "channel": "imfcnd",
+     "channel_url": "https://www.youtube.com/channel/UCkgePJoj5Foh1DqPo3l-Swg",
+     "channel_handle": "@imfcnd",
+     "views": 1637157,
+     "likes": 9145,
+     "comments": 40,
+     "uploaded": "2026-08-04",
+     "duration": 1382,
+     "thumb": "https://i.ytimg.com/vi/cxQWvIJyVlY/hqdefault.jpg",
+     "top_comment": {
+      "text": "Finally, a channel that shows strictly the player we care about and not his fuh ahh teammates 🙏",
+      "author": "@asappi1",
+      "likes": 388
+     },
+     "score": 13.503
+    },
+    {
+     "id": "9MVib5ZyFps",
+     "title": "GRAND FINAL! Vitality vs MOUZ - HIGHLIGHTS - ESL Pro League Season 24 | CS2",
+     "channel": "ESL Counter-Strike Highlights",
+     "channel_url": "https://www.youtube.com/channel/UCDQZcZZwv-RhxHxJpHCdmbQ",
+     "channel_handle": "@ESLCSHighlights",
+     "views": 636691,
+     "likes": 4164,
+     "comments": 40,
+     "uploaded": "2026-10-11",
+     "duration": 4942,
+     "thumb": "https://i.ytimg.com/vi/9MVib5ZyFps/hqdefault.jpg",
+     "top_comment": {
+      "text": "“They don’t hate the good ones, they hate the great ones.” -Kobe Bryant. Honestly perfectly describes the teams like Vitality, Prime Astralis and Prime Fnatic.",
+      "author": "@ImmoralSomberlain",
+      "likes": 572
+     },
+     "score": 13.432
+    },
+    {
+     "id": "xdstSkyavew",
+     "title": "BEST MOMENTS of IEM Cologne Major 2026 Playoffs | CS2",
+     "channel": "ESL Counter-Strike Highlights",
+     "channel_url": "https://www.youtube.com/channel/UCDQZcZZwv-RhxHxJpHCdmbQ",
+     "channel_handle": "@ESLCSHighlights",
+     "views": 779817,
+     "likes": 8657,
+     "comments": 40,
+     "uploaded": "2026-06-21",
+     "duration": 889,
+     "thumb": "https://i.ytimg.com/vi/xdstSkyavew/hqdefault.jpg",
+     "top_comment": {
+      "text": "Niko THE GOAT finally has his Major",
+      "author": "@lolokath99",
+      "likes": 786
+     },
+     "score": 13.084
+    },
+    {
+     "id": "QVctog5F_jY",
+     "title": "Counter Strike 2 Ranked Gameplay 4K (No Commentary)",
+     "channel": "Hytron",
+     "channel_url": "https://www.youtube.com/channel/UCdkXYhPUihtjQWGfwiFWiPg",
+     "channel_handle": "@HytronYT",
+     "views": 2499196,
+     "likes": 20484,
+     "comments": 40,
+     "uploaded": "2024-04-24",
+     "duration": 2148,
+     "thumb": "https://i.ytimg.com/vi/QVctog5F_jY/hqdefault.jpg",
+     "top_comment": {
+      "text": "5:29 bro had a heart atack",
+      "author": "@MandarinaWillson",
+      "likes": 411
+     },
+     "score": 12.63
     }
    ]
   },
@@ -376,8 +767,8 @@
    "id": "wow",
    "name": "World of Warcraft",
    "short": "WoW",
-   "why": "Twitch #3 (81k avg)",
-   "twitch_rank": 3,
+   "why": "Twitch #5 (87k avg)",
+   "twitch_rank": 5,
    "queries": [
     "World of Warcraft gameplay",
     "World of Warcraft best moments 2026",
@@ -385,99 +776,61 @@
    ],
    "videos": [
     {
-     "id": "n2Wg46fwmb0",
-     "title": "Launch Overview | World of Warcraft: Forever",
-     "channel": "World of Warcraft",
-     "channel_url": "https://www.youtube.com/channel/UCbLj9QP9FAaHs_647QckGtg",
-     "channel_handle": "@Warcraft",
-     "views": 2117163,
-     "likes": 39371,
+     "id": "4P8DsT_bLUw",
+     "title": "WoW Forever Changed My Life",
+     "channel": "Asmongold TV  ",
+     "channel_url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
+     "channel_handle": "@AsmonTV",
+     "views": 2833829,
+     "likes": 48383,
      "comments": 40,
-     "uploaded": "2026-11-03",
-     "duration": 1839,
-     "thumb": "https://i.ytimg.com/vi/n2Wg46fwmb0/hqdefault.jpg",
+     "uploaded": "2026-09-18",
+     "duration": 18856,
+     "thumb": "https://i.ytimg.com/vi/4P8DsT_bLUw/hqdefault.jpg",
      "top_comment": {
-      "text": "I was a dad playing with my 3yo on my lap. Now he's 25 and giving me tips for Forever's release.",
-      "author": "@sagittated",
-      "likes": 3800
+      "text": "This is like giving a recovering alcoholic an ice cold beer.",
+      "author": "@nate32396",
+      "likes": 9000
      },
-     "score": 16.02
+     "score": 15.69
     },
     {
-     "id": "xXaXYxcbA6A",
-     "title": "World of Warcraft: Forever | New Horizons | Cinematic Trailer",
+     "id": "uQuKE0KDgiM",
+     "title": "World of Warcraft: Forever | Gameplay Trailer",
      "channel": "World of Warcraft",
      "channel_url": "https://www.youtube.com/channel/UCbLj9QP9FAaHs_647QckGtg",
      "channel_handle": "@Warcraft",
-     "views": 5005802,
-     "likes": 46666,
+     "views": 4837465,
+     "likes": 33212,
      "comments": 40,
      "uploaded": "2026-09-12",
-     "duration": 233,
-     "thumb": "https://i.ytimg.com/vi/xXaXYxcbA6A/hqdefault.jpg",
+     "duration": 179,
+     "thumb": "https://i.ytimg.com/vi/uQuKE0KDgiM/hqdefault.jpg",
      "top_comment": {
-      "text": "A turtle made it to the water",
-      "author": "@vpohorilyi",
-      "likes": 8500
+      "text": "Thank you Turtle WoW",
+      "author": "@xxzxcuzx.",
+      "likes": 11000
      },
-     "score": 15.811
+     "score": 15.44
     },
     {
-     "id": "kPnjbDGTRog",
-     "title": "So, what is WoW Forever?",
-     "channel": "Bellular Warcraft",
-     "channel_url": "https://www.youtube.com/channel/UCwiaPYufmQOq5F1TI-FzQhw",
-     "channel_handle": "@Bellular-Warcraft",
-     "views": 2432804,
-     "likes": 20234,
+     "id": "4r6guoqiRiI",
+     "title": "This Is Peak World of Warcraft Experience",
+     "channel": "Asmongold TV  ",
+     "channel_url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
+     "channel_handle": "@AsmonTV",
+     "views": 1654159,
+     "likes": 33948,
      "comments": 40,
-     "uploaded": "2026-10-07",
-     "duration": 1193,
-     "thumb": "https://i.ytimg.com/vi/kPnjbDGTRog/hqdefault.jpg",
+     "uploaded": "2026-09-20",
+     "duration": 15345,
+     "thumb": "https://i.ytimg.com/vi/4r6guoqiRiI/hqdefault.jpg",
      "top_comment": {
-      "text": "WoW Forever is reviving the golden era of MMOs with our friends who are now 40 and will fall asleep during a raid.",
-      "author": "@playgigaverse",
-      "likes": 3700
+      "text": "Here we see Asmon in his natural environment.",
+      "author": "@Icestar980",
+      "likes": 2100
      },
-     "score": 15.227
-    },
-    {
-     "id": "yY_NQGz_tvI",
-     "title": "The WoW I'll play for the rest of my life",
-     "channel": "J1mmy",
-     "channel_url": "https://www.youtube.com/channel/UCqCg6nlsQdulY4W1-peSjsQ",
-     "channel_handle": "@J1mmy",
-     "views": 862802,
-     "likes": 12878,
-     "comments": 40,
-     "uploaded": "2026-10-02",
-     "duration": 1668,
-     "thumb": "https://i.ytimg.com/vi/yY_NQGz_tvI/hqdefault.jpg",
-     "top_comment": {
-      "text": "The skyborne dance is from pulp fiction. All dances are pop culture references",
-      "author": "@mik4414",
-      "likes": 430
-     },
-     "score": 14.521
-    },
-    {
-     "id": "dT2oINOVwns",
-     "title": "Blizzard Finally Made WoW For Regular People",
-     "channel": "Bellular Warcraft",
-     "channel_url": "https://www.youtube.com/channel/UCwiaPYufmQOq5F1TI-FzQhw",
-     "channel_handle": "@Bellular-Warcraft",
-     "views": 808920,
-     "likes": 10455,
-     "comments": 40,
-     "uploaded": "2026-10-11",
-     "duration": 884,
-     "thumb": "https://i.ytimg.com/vi/dT2oINOVwns/hqdefault.jpg",
-     "top_comment": {
-      "text": "Its the Millennial Retirement Home. And I'm tired, boss. Think I'll settle in there.",
-      "author": "@codipherus66",
-      "likes": 1800
-     },
-     "score": 14.493
+     "score": 15.258
     },
     {
      "id": "YJlVs19-nJY",
@@ -485,7 +838,7 @@
      "channel": "Xaryu",
      "channel_url": "https://www.youtube.com/channel/UCAbaiKvP8kZfY706loT4ivg",
      "channel_handle": "@Xaryu",
-     "views": 1604807,
+     "views": 1607824,
      "likes": 9433,
      "comments": 40,
      "uploaded": "2026-09-13",
@@ -496,45 +849,45 @@
       "author": "@85Hellkite",
       "likes": 3700
      },
-     "score": 14.367
+     "score": 14.245
     },
     {
-     "id": "OMtSYH3UcNA",
-     "title": "WoW Forever: Absolutely Everything You Need To Know",
-     "channel": "Force Gaming",
-     "channel_url": "https://www.youtube.com/channel/UCGhs9S33RAeT5DEuKTO4Oew",
-     "channel_handle": "@ForceGamingYT",
-     "views": 965087,
-     "likes": 9736,
+     "id": "TU9yAvkkIJ4",
+     "title": "I Played WoW's Most Hated Role for 100 Hours",
+     "channel": "Tettles",
+     "channel_url": "https://www.youtube.com/channel/UCQxhna2XRWA_Pts6abbpEIg",
+     "channel_handle": "@Tettles",
+     "views": 474973,
+     "likes": 7196,
      "comments": 40,
-     "uploaded": "2026-09-16",
-     "duration": 1849,
-     "thumb": "https://i.ytimg.com/vi/OMtSYH3UcNA/hqdefault.jpg",
+     "uploaded": "2026-08-05",
+     "duration": 9313,
+     "thumb": "https://i.ytimg.com/vi/TU9yAvkkIJ4/hqdefault.jpg",
      "top_comment": {
-      "text": "PirateSoftware catching a stray straight away made my day.",
-      "author": "@adamberglund5770",
-      "likes": 1400
+      "text": "I know these take forever to make but these are my favorite types of your videos. This one's also relevant to me as I just started learning how to heal in m+ and raid a few weeks ago. Great vid!",
+      "author": "@DEMUR6IX",
+      "likes": 433
      },
-     "score": 14.194
+     "score": 13.243
     },
     {
-     "id": "gbkE6N3DZ28",
-     "title": "I Tried WoW Forever as a New Player — Now I’m Hooked",
-     "channel": "Zilla",
-     "channel_url": "https://www.youtube.com/channel/UCk7HIuVjHPLzqikp2h-ETCA",
-     "channel_handle": "@TheRealGodzilla",
-     "views": 561678,
-     "likes": 5514,
+     "id": "1bNDaUuHhQ8",
+     "title": "I tried WoW Forever as a new player — is it any good?",
+     "channel": "Neon Knight",
+     "channel_url": "https://www.youtube.com/channel/UCowewvWdN2UZjM-LwavCrcA",
+     "channel_handle": "@NeonKnight",
+     "views": 351436,
+     "likes": 2409,
      "comments": 40,
-     "uploaded": "2026-09-29",
-     "duration": 632,
-     "thumb": "https://i.ytimg.com/vi/gbkE6N3DZ28/hqdefault.jpg",
+     "uploaded": "2026-11-06",
+     "duration": 560,
+     "thumb": "https://i.ytimg.com/vi/1bNDaUuHhQ8/hqdefault.jpg",
      "top_comment": {
-      "text": "I love that you called them “horses”. Welcome to WoW.",
-      "author": "@GreenLeaderMusic",
-      "likes": 332
+      "text": "I played WoW from 2008 to 2020. Was a progression raider from Wrath to Legion. Miss the hell out of it but I’ll never go back. Can’t relapse on that addiction.",
+      "author": "@YarbTheLegend",
+      "likes": 286
      },
-     "score": 13.702
+     "score": 13.102
     },
     {
      "id": "qmod88zLMKc",
@@ -542,8 +895,8 @@
      "channel": "CupppaJoe+",
      "channel_url": "https://www.youtube.com/channel/UCuZhxhPKH2AKRlIJafist1A",
      "channel_handle": "@CupppaJoePlus",
-     "views": 1058947,
-     "likes": 13145,
+     "views": 1076922,
+     "likes": 13260,
      "comments": 40,
      "uploaded": "2026-02-16",
      "duration": 1357,
@@ -553,231 +906,58 @@
       "author": "@alexandert.8753",
       "likes": 2000
      },
-     "score": 13.129
+     "score": 13.087
     },
     {
-     "id": "aQfWto_5Hnw",
-     "title": "Top 10 Hardest Raid Bosses of All Time in World of Warcraft [Reforged]",
-     "channel": "hirumaredx",
-     "channel_url": "https://www.youtube.com/channel/UCap5sQEW2w7aoM2ehCdNVNQ",
-     "channel_handle": "@hirumaredx",
-     "views": 3635150,
-     "likes": 24564,
+     "id": "i2otySKnv9E",
+     "title": "I Tried WoW: Forever (as a complete WoW beginner)",
+     "channel": "CupppaJoe+",
+     "channel_url": "https://www.youtube.com/channel/UCuZhxhPKH2AKRlIJafist1A",
+     "channel_handle": "@CupppaJoePlus",
+     "views": 473239,
+     "likes": 3482,
      "comments": 40,
-     "uploaded": "2019-10-04",
-     "duration": 2985,
-     "thumb": "https://i.ytimg.com/vi/aQfWto_5Hnw/hqdefault.jpg",
+     "uploaded": "2026-09-26",
+     "duration": 1669,
+     "thumb": "https://i.ytimg.com/vi/i2otySKnv9E/hqdefault.jpg",
      "top_comment": {
-      "text": "I'm amazed you kept my attention for 50 minutes with this, it really did not feel like 50 minutes to me !",
-      "author": "@yarigaso",
-      "likes": 1900
+      "text": "I feel so sorry for your 1 key LMAO",
+      "author": "@yamaddie",
+      "likes": 512
      },
-     "score": 12.982
-    }
-   ]
-  },
-  {
-   "id": "cs2",
-   "name": "Counter-Strike 2",
-   "short": "CS2",
-   "why": "Twitch #4 (71k avg) · Steam most played #1",
-   "twitch_rank": 4,
-   "steam_rank": 1,
-   "queries": [
-    "Counter-Strike 2 highlights",
-    "CS2 best plays 2026",
-    "CS2 gameplay"
-   ],
-   "videos": [
-    {
-     "id": "XtVDrt8uJiw",
-     "title": "My First Counter-Strike 2 Experience",
-     "channel": "SMii7Yplus",
-     "channel_url": "https://www.youtube.com/channel/UC-gW4TeZAlKm7UATp24JsWQ",
-     "channel_handle": "@SMii7Yplus",
-     "views": 4198286,
-     "likes": 124844,
-     "comments": 40,
-     "uploaded": "2023-04-28",
-     "duration": 1356,
-     "thumb": "https://i.ytimg.com/vi/XtVDrt8uJiw/hqdefault.jpg",
-     "top_comment": {
-      "text": "I love seeing Flom & Get_Right whiff because it makes me feel more competent for my failures LMAO",
-      "author": "@Draenen",
-      "likes": 3600
-     },
-     "score": 14.439
+     "score": 13.064
     },
     {
-     "id": "OkNShuUx_Qw",
-     "title": "CS2 REWIND 2025",
-     "channel": "Virre CS2",
-     "channel_url": "https://www.youtube.com/channel/UCC6CbMzckAgAz-8MVul2IPA",
-     "channel_handle": "@VirreCSGO",
-     "views": 682709,
-     "likes": 38213,
-     "comments": 40,
-     "uploaded": "2025-12-29",
-     "duration": 1684,
-     "thumb": "https://i.ytimg.com/vi/OkNShuUx_Qw/hqdefault.jpg",
-     "top_comment": {
-      "text": "you never fail to deliver",
-      "author": "@FURI",
-      "likes": 1700
-     },
-     "score": 14.396
+     "id": "O5vzOHxUlOQ",
+     "title": "WoW Forever Just Delivered the TOUGHEST Classic Raiding Experience in Years...",
+     "channel": "Esfand",
+     "channel_url": "https://www.youtube.com/channel/UChX76aZbAkJBdQQ2iAm-GQg",
+     "channel_handle": "@EsfandTV",
+     "views": 208341,
+     "likes": 1451,
+     "uploaded": "2026-12-10",
+     "duration": 2400,
+     "thumb": "https://i.ytimg.com/vi/O5vzOHxUlOQ/hqdefault.jpg",
+     "score": 13.053
     },
     {
-     "id": "KyR6t14YCq8",
-     "title": "BLAST Rivals 2026 Season 2 - CS2 FRAGMOVIE",
-     "channel": "Virre CS2",
-     "channel_url": "https://www.youtube.com/channel/UCC6CbMzckAgAz-8MVul2IPA",
-     "channel_handle": "@VirreCSGO",
-     "views": 198741,
-     "likes": 6132,
+     "id": "0Bj5IDCtjh4",
+     "title": "Onyxia Has 6 Million Health and the First Raid Night Was Wipe After Wipe | WoW Forever Moments",
+     "channel": "Azeroth Moments",
+     "channel_url": "https://www.youtube.com/channel/UCC4WhoIB_70-0LJrdeBFHXQ",
+     "channel_handle": "@DailyAzerothMoments",
+     "views": 299288,
+     "likes": 1083,
      "comments": 40,
-     "uploaded": "2026-11-16",
-     "duration": 760,
-     "thumb": "https://i.ytimg.com/vi/KyR6t14YCq8/hqdefault.jpg",
+     "uploaded": "2026-12-10",
+     "duration": 827,
+     "thumb": "https://i.ytimg.com/vi/0Bj5IDCtjh4/hqdefault.jpg",
      "top_comment": {
-      "text": "damn no Furia 13-0 Vitality mention is kinda crazy",
-      "author": "@vicb0",
-      "likes": 649
+      "text": "As an alchemist I think this is a good thing.",
+      "author": "@bradhorner",
+      "likes": 317
      },
-     "score": 14.243
-    },
-    {
-     "id": "k7VFsKCzN2E",
-     "title": "CS2 as a Beginner is NOT for The Weak",
-     "channel": "urAverageAdam",
-     "channel_url": "https://www.youtube.com/channel/UCa_8SWo1NrnNLE6-M-qEnew",
-     "channel_handle": "@urAvrAdam",
-     "views": 853732,
-     "likes": 27207,
-     "comments": 40,
-     "uploaded": "2026-02-15",
-     "duration": 867,
-     "thumb": "https://i.ytimg.com/vi/k7VFsKCzN2E/hqdefault.jpg",
-     "top_comment": {
-      "text": "dude genuinely has the csgo accent",
-      "author": "@6ebee",
-      "likes": 2400
-     },
-     "score": 13.915
-    },
-    {
-     "id": "21RVkTyknGM",
-     "title": "I'm In My 2nd Counter Strike Prime...",
-     "channel": "shroud",
-     "channel_url": "https://www.youtube.com/channel/UCoz3Kpu5lv-ALhR4h9bDvcw",
-     "channel_handle": "@shroud",
-     "views": 1675132,
-     "likes": 22136,
-     "comments": 40,
-     "uploaded": "2026-04-26",
-     "duration": 1167,
-     "thumb": "https://i.ytimg.com/vi/21RVkTyknGM/hqdefault.jpg",
-     "top_comment": {
-      "text": "Flicking onto the chicken is mad work",
-      "author": "@Noopppppppp",
-      "likes": 1900
-     },
-     "score": 13.835
-    },
-    {
-     "id": "P9Z-_7au8rQ",
-     "title": "CS2 Is Finally Better Than CS:GO",
-     "channel": "ohnepixel raw",
-     "channel_url": "https://www.youtube.com/channel/UCWX7tzz1JJVc2Usx0BRn1Cg",
-     "channel_handle": "@ohnepixelraw",
-     "views": 594949,
-     "likes": 6794,
-     "comments": 40,
-     "uploaded": "2026-10-06",
-     "duration": 1625,
-     "thumb": "https://i.ytimg.com/vi/P9Z-_7au8rQ/hqdefault.jpg",
-     "top_comment": {
-      "text": "finally a cs video since 1945 🥀✌",
-      "author": "@GigaChad-i9p9n",
-      "likes": 1400
-     },
-     "score": 13.803
-    },
-    {
-     "id": "cxQWvIJyVlY",
-     "title": "donk (34-11) 5513 ELO - FACEIT TOP #1 | CS2 DEMO POV + VOICECOMMS",
-     "channel": "imfcnd",
-     "channel_url": "https://www.youtube.com/channel/UCkgePJoj5Foh1DqPo3l-Swg",
-     "channel_handle": "@imfcnd",
-     "views": 1562067,
-     "likes": 8878,
-     "comments": 40,
-     "uploaded": "2026-08-04",
-     "duration": 1382,
-     "thumb": "https://i.ytimg.com/vi/cxQWvIJyVlY/hqdefault.jpg",
-     "top_comment": {
-      "text": "Finally, a channel that shows strictly the player we care about and not his fuh ahh teammates 🙏",
-      "author": "@asappi1",
-      "likes": 371
-     },
-     "score": 13.571
-    },
-    {
-     "id": "xdstSkyavew",
-     "title": "BEST MOMENTS of IEM Cologne Major 2026 Playoffs | CS2",
-     "channel": "ESL Counter-Strike Highlights",
-     "channel_url": "https://www.youtube.com/channel/UCDQZcZZwv-RhxHxJpHCdmbQ",
-     "channel_handle": "@ESLCSHighlights",
-     "views": 756421,
-     "likes": 8586,
-     "comments": 40,
-     "uploaded": "2026-06-21",
-     "duration": 889,
-     "thumb": "https://i.ytimg.com/vi/xdstSkyavew/hqdefault.jpg",
-     "top_comment": {
-      "text": "Niko THE GOAT finally has his Major",
-      "author": "@lolokath99",
-      "likes": 786
-     },
-     "score": 13.159
-    },
-    {
-     "id": "umS8vTnRbo0",
-     "title": "FaZe vs GOSH - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 1 | CS2",
-     "channel": "PGL Counter-Strike Highlights",
-     "channel_url": "https://www.youtube.com/channel/UC3y-TwdfrUfm7Iindvvxsjg",
-     "channel_handle": "@Counter_Strike_Highlights",
-     "views": 196845,
-     "likes": 1058,
-     "comments": 40,
-     "uploaded": "2026-11-24",
-     "duration": 703,
-     "thumb": "https://i.ytimg.com/vi/umS8vTnRbo0/hqdefault.jpg",
-     "top_comment": {
-      "text": "No synergy in bc game (gosh). I am surprised that faze even lost 3 rounds against them , that on faze",
-      "author": "@somebodyprobably1520",
-      "likes": 268
-     },
-     "score": 12.678
-    },
-    {
-     "id": "QVctog5F_jY",
-     "title": "Counter Strike 2 Ranked Gameplay 4K (No Commentary)",
-     "channel": "Hytron",
-     "channel_url": "https://www.youtube.com/channel/UCdkXYhPUihtjQWGfwiFWiPg",
-     "channel_handle": "@HytronYT",
-     "views": 2436646,
-     "likes": 20224,
-     "comments": 40,
-     "uploaded": "2024-04-24",
-     "duration": 2148,
-     "thumb": "https://i.ytimg.com/vi/QVctog5F_jY/hqdefault.jpg",
-     "top_comment": {
-      "text": "5:29 bro had a heart atack",
-      "author": "@MandarinaWillson",
-      "likes": 404
-     },
-     "score": 12.616
+     "score": 13.026
     }
    ]
   },
@@ -785,8 +965,8 @@
    "id": "lol",
    "name": "League of Legends",
    "short": "LoL",
-   "why": "Twitch #5 (68k avg)",
-   "twitch_rank": 5,
+   "why": "Twitch #6 (77k avg)",
+   "twitch_rank": 6,
    "queries": [
     "League of Legends gameplay",
     "League of Legends best plays 2026",
@@ -794,32 +974,13 @@
    ],
    "videos": [
     {
-     "id": "vs3p3mNhRXo",
-     "title": "League of Legends: New Dawn Teaser",
-     "channel": "League of Legends",
-     "channel_url": "https://www.youtube.com/channel/UC2t5bjwHdUX4vM2g8TRDq5g",
-     "channel_handle": "@leagueoflegends",
-     "views": 2322861,
-     "likes": 49772,
-     "comments": 40,
-     "uploaded": "2026-11-14",
-     "duration": 121,
-     "thumb": "https://i.ytimg.com/vi/vs3p3mNhRXo/hqdefault.jpg",
-     "top_comment": {
-      "text": "Zilean will still have his current model in this update. He is ageless",
-      "author": "@Vijudo",
-      "likes": 14000
-     },
-     "score": 16.476
-    },
-    {
      "id": "qdj3HPOQRQQ",
      "title": "BEST OF WORLDS 2026",
      "channel": "Caedrel",
      "channel_url": "https://www.youtube.com/channel/UCOFiUtKui6-x4T-J7_DgCag",
      "channel_handle": "@Caedrel",
-     "views": 940833,
-     "likes": 7202,
+     "views": 975645,
+     "likes": 7336,
      "comments": 40,
      "uploaded": "2026-11-16",
      "duration": 797,
@@ -829,7 +990,7 @@
       "author": "@kbvibin7870",
       "likes": 1200
      },
-     "score": 14.36
+     "score": 14.223
     },
     {
      "id": "cFKuI44vV2A",
@@ -837,8 +998,8 @@
      "channel": "League of Legends",
      "channel_url": "https://www.youtube.com/channel/UC2t5bjwHdUX4vM2g8TRDq5g",
      "channel_handle": "@leagueoflegends",
-     "views": 411044,
-     "likes": 4980,
+     "views": 482505,
+     "likes": 5477,
      "comments": 40,
      "uploaded": "2026-11-14",
      "duration": 312,
@@ -846,47 +1007,28 @@
      "top_comment": {
       "text": "Not Soyeon working overtime lmao and i guess they just forgot Heartsteel 💀",
       "author": "@arenon30",
-      "likes": 793
+      "likes": 852
      },
-     "score": 13.915
+     "score": 13.862
     },
     {
-     "id": "-hA68UuaT9g",
-     "title": "How to play League of Legends...",
-     "channel": "Herold_NA",
-     "channel_url": "https://www.youtube.com/channel/UCvQVK1z4mwIAej5xib0cQXQ",
-     "channel_handle": "@Herold_NA",
-     "views": 548769,
-     "likes": 22686,
+     "id": "5sbhTpga1QM",
+     "title": "The Greatest Worlds Pentakills Ever",
+     "channel": "LoL Esports",
+     "channel_url": "https://www.youtube.com/channel/UCvqRdlKsE5Q8mf8YXbdIJLw",
+     "channel_handle": "@lolesports",
+     "views": 709539,
+     "likes": 4258,
      "comments": 40,
-     "uploaded": "2025-08-22",
-     "duration": 707,
-     "thumb": "https://i.ytimg.com/vi/-hA68UuaT9g/hqdefault.jpg",
+     "uploaded": "2026-10-13",
+     "duration": 1144,
+     "thumb": "https://i.ytimg.com/vi/5sbhTpga1QM/hqdefault.jpg",
      "top_comment": {
-      "text": "When the world needed him the least, he returned!",
-      "author": "@rasmusnielsen5163",
-      "likes": 2600
+      "text": "18:07 In the Viper penta, you can tell his midlaner is really Chovy because the Sion starts channeling q on the mid wave the moment Viper finishes the last kill.",
+      "author": "@electricspirit3600",
+      "likes": 460
      },
-     "score": 13.282
-    },
-    {
-     "id": "lWKVhcGS_0s",
-     "title": "Jynxzi’s First Time On League Of Legends",
-     "channel": "Jynxzi Live",
-     "channel_url": "https://www.youtube.com/channel/UCyNzZ1wgkOWkzYE0zbs7zhA",
-     "channel_handle": "@MoreJynxzi",
-     "views": 549590,
-     "likes": 11583,
-     "comments": 40,
-     "uploaded": "2026-04-27",
-     "duration": 4738,
-     "thumb": "https://i.ytimg.com/vi/lWKVhcGS_0s/hqdefault.jpg",
-     "top_comment": {
-      "text": "Don't walk away from League, Jynxi. RUN.",
-      "author": "@wafflekip",
-      "likes": 4000
-     },
-     "score": 13.258
+     "score": 13.345
     },
     {
      "id": "vRc657vqDVI",
@@ -894,8 +1036,8 @@
      "channel": "Synapse",
      "channel_url": "https://www.youtube.com/channel/UCVw8WSz1c_cazwOA0Yk_P_w",
      "channel_handle": "@Synapse1",
-     "views": 206990,
-     "likes": 2502,
+     "views": 269976,
+     "likes": 3134,
      "comments": 40,
      "uploaded": "2026-11-26",
      "duration": 611,
@@ -903,66 +1045,54 @@
      "top_comment": {
       "text": "10k gold back, spends it the worse way possible Viego main core",
       "author": "@Rhendryo",
-      "likes": 404
+      "likes": 569
      },
-     "score": 13.253
+     "score": 13.326
     },
     {
-     "id": "mZvqqs4uND4",
-     "title": "GEN vs BLG Highlights ALL GAMES | Worlds 2026 Grand Finals | Gen.G vs Bilibili Gaming",
-     "channel": "OPLOLReplay",
-     "channel_url": "https://www.youtube.com/channel/UC0RalGf69iYVBFteHInyJJg",
-     "channel_handle": "@oplolreplay",
-     "views": 332213,
-     "likes": 1772,
-     "comments": 40,
-     "uploaded": "2026-11-15",
-     "duration": 2923,
-     "thumb": "https://i.ytimg.com/vi/mZvqqs4uND4/hqdefault.jpg",
-     "top_comment": {
-      "text": "Ruler's back needs massage after this series",
-      "author": "@lemueltamayo1845",
-      "likes": 676
-     },
-     "score": 13.196
+     "id": "-hA68UuaT9g",
+     "title": "How to play League of Legends...",
+     "channel": "Herold_NA",
+     "channel_url": "https://www.youtube.com/channel/UCvQVK1z4mwIAej5xib0cQXQ",
+     "channel_handle": "@Herold_NA",
+     "views": 562270,
+     "likes": 22904,
+     "uploaded": "2025-08-22",
+     "duration": 707,
+     "thumb": "https://i.ytimg.com/vi/-hA68UuaT9g/hqdefault.jpg",
+     "score": 13.259
     },
     {
-     "id": "RWy1x0YGqvY",
-     "title": "T1 vs BLG ALL GAMES Highlights | Worlds 2026 Swiss Stage | T1 vs Bilibili Gaming",
-     "channel": "OPLOLReplay",
-     "channel_url": "https://www.youtube.com/channel/UC0RalGf69iYVBFteHInyJJg",
-     "channel_handle": "@oplolreplay",
-     "views": 382468,
-     "likes": 1588,
-     "comments": 40,
-     "uploaded": "2026-11-09",
-     "duration": 2237,
-     "thumb": "https://i.ytimg.com/vi/RWy1x0YGqvY/hqdefault.jpg",
-     "top_comment": {
-      "text": "Thank you and Goodbye Doran",
-      "author": "@ricky-fy7vp",
-      "likes": 691
-     },
-     "score": 13.12
-    },
-    {
-     "id": "DPAay3UOWsc",
-     "title": "Finals Highlights | Worlds 2026",
+     "id": "MiUAC8ukAFQ",
+     "title": "Moments & Memories | Worlds 2026",
      "channel": "LoL Esports",
      "channel_url": "https://www.youtube.com/channel/UCvqRdlKsE5Q8mf8YXbdIJLw",
      "channel_handle": "@lolesports",
-     "views": 332483,
-     "likes": 1745,
+     "views": 319973,
+     "likes": 2588,
      "comments": 40,
-     "uploaded": "2026-11-15",
-     "duration": 1457,
-     "thumb": "https://i.ytimg.com/vi/DPAay3UOWsc/hqdefault.jpg",
+     "uploaded": "2026-11-20",
+     "duration": 1381,
+     "thumb": "https://i.ytimg.com/vi/MiUAC8ukAFQ/hqdefault.jpg",
      "top_comment": {
-      "text": "Let's all pray for viper mom's recovery 🙏 🙏",
-      "author": "@santabirsyangdan1118",
-      "likes": 369
+      "text": "BLG! BLG! BLG! They BETTER get a great worlds song!",
+      "author": "@Another_RandomHuman",
+      "likes": 187
      },
-     "score": 13.0
+     "score": 13.198
+    },
+    {
+     "id": "lWKVhcGS_0s",
+     "title": "Jynxzi’s First Time On League Of Legends",
+     "channel": "Jynxzi Live",
+     "channel_url": "https://www.youtube.com/channel/UCyNzZ1wgkOWkzYE0zbs7zhA",
+     "channel_handle": "@MoreJynxzi",
+     "views": 559631,
+     "likes": 11654,
+     "uploaded": "2026-04-27",
+     "duration": 4738,
+     "thumb": "https://i.ytimg.com/vi/lWKVhcGS_0s/hqdefault.jpg",
+     "score": 13.194
     },
     {
      "id": "HKqhMssvwMI",
@@ -970,8 +1100,8 @@
      "channel": "Skill Capped Challenger LoL Guides",
      "channel_url": "https://www.youtube.com/channel/UCFl1mGlf5j0Qno1Kxnyv6FA",
      "channel_handle": "@skillcapped",
-     "views": 833962,
-     "likes": 15098,
+     "views": 914857,
+     "likes": 15563,
      "comments": 40,
      "uploaded": "2026-01-17",
      "duration": 2582,
@@ -979,9 +1109,233 @@
      "top_comment": {
       "text": "I know my future self is watching me through the interstellar tesseract screaming at me in this moment",
       "author": "@spaceitout1",
+      "likes": 2000
+     },
+     "score": 12.986
+    },
+    {
+     "id": "_rsQHWCqORg",
+     "title": "League of Legends MOST VIEWED Twitch Clips Of The Week! #29",
+     "channel": "Protatomonster",
+     "channel_url": "https://www.youtube.com/channel/UClh5azhOaKzdlThQFgoq-tw",
+     "channel_handle": "@Protatomonster",
+     "views": 774700,
+     "likes": 2103,
+     "comments": 19,
+     "uploaded": "2026-10-20",
+     "duration": 1216,
+     "thumb": "https://i.ytimg.com/vi/_rsQHWCqORg/hqdefault.jpg",
+     "top_comment": {
+      "text": "Baus with Deathcap is no joke",
+      "author": "@StacksChaser06",
+      "likes": 16
+     },
+     "score": 12.744
+    },
+    {
+     "id": "f-ylYvZ7luI",
+     "title": "I played the most evil mid laner in League of Legends... (THIS IS SO BROKEN)",
+     "channel": "TC Zwag",
+     "channel_url": "https://www.youtube.com/channel/UCpUS8oR-IJSP3gFYrGAWEuQ",
+     "channel_handle": "@Zwag",
+     "views": 254666,
+     "likes": 3255,
+     "comments": 40,
+     "uploaded": "2026-09-22",
+     "duration": 1746,
+     "thumb": "https://i.ytimg.com/vi/f-ylYvZ7luI/hqdefault.jpg",
+     "top_comment": {
+      "text": "First time I see Zwag lose a 1 v 1. This life is really full of surprises...",
+      "author": "@skilldeath666",
+      "likes": 87
+     },
+     "score": 12.654
+    }
+   ]
+  },
+  {
+   "id": "fortnite",
+   "name": "Fortnite",
+   "short": "Fortnite",
+   "why": "Twitch #8 (58k avg)",
+   "twitch_rank": 8,
+   "queries": [
+    "Fortnite gameplay",
+    "Fortnite best moments 2026",
+    "Fortnite chapter"
+   ],
+   "videos": [
+    {
+     "id": "3KgmY5NrEzU",
+     "title": "Fortnite Chapter 2 | Launch Trailer",
+     "channel": "Fortnite",
+     "channel_url": "https://www.youtube.com/channel/UClG8odDC8TS6Zpqk9CGVQiQ",
+     "channel_handle": "@fortnite",
+     "views": 48331985,
+     "likes": 518110,
+     "uploaded": "2019-10-15",
+     "duration": 124,
+     "thumb": "https://i.ytimg.com/vi/3KgmY5NrEzU/hqdefault.jpg",
+     "score": 16.206
+    },
+    {
+     "id": "IBFXy5R_gzs",
+     "title": "Our FIRST LOOK At FORTNITE INFINITE! (End of Chapters)",
+     "channel": "Top5Gaming",
+     "channel_url": "https://www.youtube.com/channel/UCYn6CZe5UGIyPe9WJb0pTrg",
+     "channel_handle": "@T5G",
+     "views": 2615344,
+     "likes": 27073,
+     "comments": 40,
+     "uploaded": "2026-11-28",
+     "duration": 706,
+     "thumb": "https://i.ytimg.com/vi/IBFXy5R_gzs/hqdefault.jpg",
+     "top_comment": {
+      "text": "bro fortnite 2 sounds like 2019 clickbait😭",
+      "author": "@basharattar2879",
+      "likes": 4500
+     },
+     "score": 15.786
+    },
+    {
+     "id": "ax4WsGrtCng",
+     "title": "The Next Era of Fortnite...",
+     "channel": "SypherPK",
+     "channel_url": "https://www.youtube.com/channel/UC_q5WZtFp36adwqhKpZzxwQ",
+     "channel_handle": "@SypherPK",
+     "views": 1794092,
+     "likes": 18714,
+     "comments": 40,
+     "uploaded": "2026-11-27",
+     "duration": 602,
+     "thumb": "https://i.ytimg.com/vi/ax4WsGrtCng/hqdefault.jpg",
+     "top_comment": {
+      "text": "Sypher genuinely makes a video like this every couple of months 😭💔",
+      "author": "@EmeraldWasTaken",
       "likes": 1900
      },
-     "score": 12.999
+     "score": 15.336
+    },
+    {
+     "id": "Iz3QFJtQPkU",
+     "title": "I Played Fortnite Chapter 2",
+     "channel": "LazarBeam",
+     "channel_url": "https://www.youtube.com/channel/UCw1SQ6QRRtfAhrN_cjkrOgA",
+     "channel_handle": "@LazarBeam",
+     "views": 8980792,
+     "likes": 187600,
+     "comments": 40,
+     "uploaded": "2024-08-12",
+     "duration": 748,
+     "thumb": "https://i.ytimg.com/vi/Iz3QFJtQPkU/hqdefault.jpg",
+     "top_comment": {
+      "text": "It's a good century when Lazarbeam uploads.",
+      "author": "@sumirsharma1173",
+      "likes": 8400
+     },
+     "score": 15.004
+    },
+    {
+     "id": "ZKWGn9dmG4Q",
+     "title": "Fortnite CHAPTER 8 IS IN TROUBLE..",
+     "channel": "Top5Gaming",
+     "channel_url": "https://www.youtube.com/channel/UCYn6CZe5UGIyPe9WJb0pTrg",
+     "channel_handle": "@T5G",
+     "views": 1326651,
+     "likes": 11630,
+     "comments": 40,
+     "uploaded": "2026-11-25",
+     "duration": 673,
+     "thumb": "https://i.ytimg.com/vi/ZKWGn9dmG4Q/hqdefault.jpg",
+     "top_comment": {
+      "text": "Community made skins would be cool to see in the crew packs as the monthly crew skins. And then later on they'd be added into the shop, but there'd be an extra style only available in the crew.",
+      "author": "@julle_456",
+      "likes": 428
+     },
+     "score": 14.874
+    },
+    {
+     "id": "3a2WaoaBlmE",
+     "title": "Fortnite Zero Hour Full Event Experience",
+     "channel": "Fortnite",
+     "channel_url": "https://www.youtube.com/channel/UClG8odDC8TS6Zpqk9CGVQiQ",
+     "channel_handle": "@fortnite",
+     "views": 2491340,
+     "likes": 42241,
+     "uploaded": "2025-12-06",
+     "duration": 600,
+     "thumb": "https://i.ytimg.com/vi/3a2WaoaBlmE/hqdefault.jpg",
+     "score": 14.035
+    },
+    {
+     "id": "7zPT5czKVY4",
+     "title": "The Best Fortnite Chapter",
+     "channel": "SypherPK",
+     "channel_url": "https://www.youtube.com/channel/UC_q5WZtFp36adwqhKpZzxwQ",
+     "channel_handle": "@SypherPK",
+     "views": 358285,
+     "likes": 11698,
+     "comments": 40,
+     "uploaded": "2026-07-13",
+     "duration": 1232,
+     "thumb": "https://i.ytimg.com/vi/7zPT5czKVY4/hqdefault.jpg",
+     "top_comment": {
+      "text": "I miss chapter 4 to this day",
+      "author": "@joshshell210",
+      "likes": 481
+     },
+     "score": 13.784
+    },
+    {
+     "id": "ckoH2CktHTE",
+     "title": "WE PLAYED FORTNITE CHAPTER 7 *ZERO HOUR* LIVE EVENT...",
+     "channel": "Techy",
+     "channel_url": "https://www.youtube.com/channel/UCFmIhbx3_RkwlMLPA4Xv8-w",
+     "channel_handle": "@TechysYT",
+     "views": 2656338,
+     "likes": 22760,
+     "comments": 40,
+     "uploaded": "2025-11-29",
+     "duration": 679,
+     "thumb": "https://i.ytimg.com/vi/ckoH2CktHTE/hqdefault.jpg",
+     "top_comment": {
+      "text": "Zombie a shot of Kevin, the cube",
+      "author": "@NatalieStevenson-g9z",
+      "likes": 38
+     },
+     "score": 13.407
+    },
+    {
+     "id": "CHHf6L7nXBY",
+     "title": "The *RANDOM* CHAPTER 5 BOSS Challenge! (Fortnite)",
+     "channel": "TG Plays",
+     "channel_url": "https://www.youtube.com/channel/UCqVCSWnuOSPm26orvNDTuWQ",
+     "channel_handle": "@TGplays",
+     "views": 3274092,
+     "likes": 34735,
+     "uploaded": "2023-12-06",
+     "duration": 982,
+     "thumb": "https://i.ytimg.com/vi/CHHf6L7nXBY/hqdefault.jpg",
+     "score": 13.141
+    },
+    {
+     "id": "V74tHiRNXB0",
+     "title": "Every Fortnite Pro's BEST Clip...",
+     "channel": "FNCS Pickaxe",
+     "channel_url": "https://www.youtube.com/channel/UCeo9RiHNVKAOCeIbnaiBawg",
+     "channel_handle": "@FNCSPickaxe",
+     "views": 331035,
+     "likes": 2415,
+     "comments": 40,
+     "uploaded": "2026-11-17",
+     "duration": 683,
+     "thumb": "https://i.ytimg.com/vi/V74tHiRNXB0/hqdefault.jpg",
+     "top_comment": {
+      "text": "yeah that Marius clip is the best of all time",
+      "author": "@SP2SP2SP2",
+      "likes": 50
+     },
+     "score": 12.996
     }
    ]
   },
@@ -989,8 +1343,8 @@
    "id": "dota2",
    "name": "Dota 2",
    "short": "Dota 2",
-   "why": "Twitch #6 (61k avg) · Steam most played #3",
-   "twitch_rank": 6,
+   "why": "Twitch #9 (55k avg) · Steam most played #3",
+   "twitch_rank": 9,
    "steam_rank": 3,
    "queries": [
     "Dota 2 highlights",
@@ -999,61 +1353,49 @@
    ],
    "videos": [
     {
+     "id": "dBSOGqWCKu4",
+     "title": "Bex & Bogg – Hero Spotlight | All Abilities Explained – Dota 2",
+     "channel": "DotaCinema",
+     "channel_url": "https://www.youtube.com/channel/UCNRQ-DWUXf4UVN9L31Y9f3Q",
+     "channel_handle": "@DotaCinema",
+     "views": 451028,
+     "likes": 3145,
+     "uploaded": "2026-12-09",
+     "duration": 396,
+     "thumb": "https://i.ytimg.com/vi/dBSOGqWCKu4/hqdefault.jpg",
+     "score": 13.848
+    },
+    {
+     "id": "em0DDuZbjdQ",
+     "title": "Trailer SFM The International 2026 Dota 2",
+     "channel": "DotaCinema",
+     "channel_url": "https://www.youtube.com/channel/UCNRQ-DWUXf4UVN9L31Y9f3Q",
+     "channel_handle": "@DotaCinema",
+     "views": 176704,
+     "likes": 6964,
+     "comments": 40,
+     "uploaded": "2026-08-23",
+     "duration": 214,
+     "thumb": "https://i.ytimg.com/vi/em0DDuZbjdQ/hqdefault.jpg",
+     "top_comment": {
+      "text": "Watching Dota 2 Reporter again brought tears to my face T_T",
+      "author": "@GosuGamersOfficial",
+      "likes": 946
+     },
+     "score": 13.471
+    },
+    {
      "id": "Gh8HoRr4Ml0",
      "title": "GRAND FINAL! TEAM VISION vs TEAM SPIRIT - HIGHLIGHTS - The International 2026 | DOTA 2",
      "channel": "PGL DOTA2",
      "channel_url": "https://www.youtube.com/channel/UC7VWLs_Ivccq22rM2_xo0Rg",
      "channel_handle": "@PGL_DOTA2",
-     "views": 849783,
-     "likes": 5517,
-     "comments": 40,
+     "views": 871699,
+     "likes": 5589,
      "uploaded": "2026-08-23",
      "duration": 4077,
      "thumb": "https://i.ytimg.com/vi/Gh8HoRr4Ml0/hqdefault.jpg",
-     "top_comment": {
-      "text": "I think Collapse has cemented himself as the Greatest Offlane of All Time (GOAT).",
-      "author": "@wil3zra229",
-      "likes": 1200
-     },
-     "score": 13.492
-    },
-    {
-     "id": "YxB6Sf6K540",
-     "title": "GRAND FINAL! TEAM LIQUID vs TEAM YANDEX - Official Highlights - BLAST SLAM IX Dota 2",
-     "channel": "BLAST SLAM Dota 2",
-     "channel_url": "https://www.youtube.com/channel/UCAvIC2XmBLLXFPdveirTrmw",
-     "channel_handle": "@BLASTDota",
-     "views": 246080,
-     "likes": 1790,
-     "comments": 40,
-     "uploaded": "2026-11-29",
-     "duration": 4183,
-     "thumb": "https://i.ytimg.com/vi/YxB6Sf6K540/hqdefault.jpg",
-     "top_comment": {
-      "text": "So much more fun to watch Dota when there are new strong teams. GG Liquid. Congrats to Wisper for his first Tier 1 championship.",
-      "author": "@nvidia980",
-      "likes": 405
-     },
-     "score": 13.232
-    },
-    {
-     "id": "sc_vhUc-yw0",
-     "title": "ELIMINATION MATCH! TEAM SPIRIT vs XTREME GAMING - Official Highlights - BLAST SLAM IX Dota 2",
-     "channel": "BLAST SLAM Dota 2",
-     "channel_url": "https://www.youtube.com/channel/UCAvIC2XmBLLXFPdveirTrmw",
-     "channel_handle": "@BLASTDota",
-     "views": 329475,
-     "likes": 1532,
-     "comments": 40,
-     "uploaded": "2026-11-21",
-     "duration": 2426,
-     "thumb": "https://i.ytimg.com/vi/sc_vhUc-yw0/hqdefault.jpg",
-     "top_comment": {
-      "text": "Quinn and Synderen are great casters",
-      "author": "@nvidia980",
-      "likes": 274
-     },
-     "score": 13.117
+     "score": 13.395
     },
     {
      "id": "GBidzXfvqwU",
@@ -1061,8 +1403,8 @@
      "channel": "CupppaJoe+",
      "channel_url": "https://www.youtube.com/channel/UCuZhxhPKH2AKRlIJafist1A",
      "channel_handle": "@CupppaJoePlus",
-     "views": 374858,
-     "likes": 5740,
+     "views": 389119,
+     "likes": 5841,
      "comments": 40,
      "uploaded": "2026-05-15",
      "duration": 1410,
@@ -1070,9 +1412,9 @@
      "top_comment": {
       "text": "I genuinely believe there is no real way for a new player to get into dota other than having a friend that already plays and can teach you",
       "author": "@PerroConChaleco",
-      "likes": 2600
+      "likes": 2700
      },
-     "score": 12.773
+     "score": 12.717
     },
     {
      "id": "FU6jTEfTBTY",
@@ -1080,8 +1422,8 @@
      "channel": "Dota 2 Rapier",
      "channel_url": "https://www.youtube.com/channel/UC0NM4tKT5s9szqnK3jp6dEw",
      "channel_handle": "@Dota2Rapier",
-     "views": 359046,
-     "likes": 1139,
+     "views": 361759,
+     "likes": 1142,
      "comments": 40,
      "uploaded": "2026-10-28",
      "duration": 2134,
@@ -1091,45 +1433,45 @@
       "author": "@numbonvalium",
       "likes": 369
      },
-     "score": 12.673
+     "score": 12.529
     },
     {
-     "id": "qv5MT__VxB0",
-     "title": "TEAM SPIRIT vs YANDEX  - GRAND FINAL! ▌PARI UNIVERSE DOTA 2",
-     "channel": "Dota 2 Rapier",
-     "channel_url": "https://www.youtube.com/channel/UC0NM4tKT5s9szqnK3jp6dEw",
-     "channel_handle": "@Dota2Rapier",
-     "views": 325522,
-     "likes": 961,
+     "id": "ColfvV3PGvc",
+     "title": "Moments in Dota 2 History we will NEVER forget",
+     "channel": "hOlyhexOr",
+     "channel_url": "https://www.youtube.com/channel/UC1YCxISkweN5vLsOJ0zElZQ",
+     "channel_handle": "@hOlyhexOr",
+     "views": 2182606,
+     "likes": 13763,
      "comments": 40,
-     "uploaded": "2026-11-01",
-     "duration": 2837,
-     "thumb": "https://i.ytimg.com/vi/qv5MT__VxB0/hqdefault.jpg",
+     "uploaded": "2023-03-26",
+     "duration": 1318,
+     "thumb": "https://i.ytimg.com/vi/ColfvV3PGvc/hqdefault.jpg",
      "top_comment": {
-      "text": "Batyuk MVP. One off best offlane tournament performance I hv seen.",
-      "author": "@Phoenix-il5hc",
-      "likes": 208
+      "text": "Miracle is real miracle of Dota2 history...",
+      "author": "@bilemedim",
+      "likes": 1300
      },
-     "score": 12.586
+     "score": 12.333
     },
     {
-     "id": "M4YL3N-Vozo",
-     "title": "NIGMA GALAXY vs TEAM FALCONS - HIGHLIGHTS - The International 2026 | DOTA 2",
-     "channel": "PGL DOTA2",
-     "channel_url": "https://www.youtube.com/channel/UC7VWLs_Ivccq22rM2_xo0Rg",
-     "channel_handle": "@PGL_DOTA2",
-     "views": 225787,
-     "likes": 2020,
+     "id": "UwsI9UEktk8",
+     "title": "The Best Plays In Dota 2 History",
+     "channel": "Dota 2 PowerPoints",
+     "channel_url": "https://www.youtube.com/channel/UCh6_6pZ5idSaBJQ-5GCRhNA",
+     "channel_handle": "@Dota2PowerPoints",
+     "views": 97851,
+     "likes": 1344,
      "comments": 40,
-     "uploaded": "2026-08-20",
-     "duration": 1935,
-     "thumb": "https://i.ytimg.com/vi/M4YL3N-Vozo/hqdefault.jpg",
+     "uploaded": "2026-10-22",
+     "duration": 902,
+     "thumb": "https://i.ytimg.com/vi/UwsI9UEktk8/hqdefault.jpg",
      "top_comment": {
-      "text": "I could feel hundred thousands of people's hearts drop simultaneously during that high ground fail. It was like an entire town got PTSD at the same time lmao",
-      "author": "@so-toa9758",
-      "likes": 537
+      "text": "Ceb was for the longest time the coolest offlaner there was, he was so cool you even forgot that he's French!",
+      "author": "@StardustTheBrewmaster",
+      "likes": 349
      },
-     "score": 12.299
+     "score": 12.28
     },
     {
      "id": "uwRFkDuj5rY",
@@ -1137,8 +1479,8 @@
      "channel": "DATOHLEONG",
      "channel_url": "https://www.youtube.com/channel/UCrRlDvN5Ea2OauDLtNBMyfw",
      "channel_handle": "@datohleonggez",
-     "views": 696138,
-     "likes": 12168,
+     "views": 709199,
+     "likes": 12252,
      "comments": 40,
      "uploaded": "2025-03-03",
      "duration": 751,
@@ -1148,45 +1490,39 @@
       "author": "@mintheinoo4651",
       "likes": 2800
      },
-     "score": 12.271
+     "score": 12.267
     },
     {
-     "id": "NVT-Iu8ZDxA",
-     "title": "TOP-25 Best Plays of TI15 The International 2026 - Dota 2",
-     "channel": "hOlyhexOr",
-     "channel_url": "https://www.youtube.com/channel/UC1YCxISkweN5vLsOJ0zElZQ",
-     "channel_handle": "@hOlyhexOr",
-     "views": 201394,
-     "likes": 1410,
+     "id": "M4YL3N-Vozo",
+     "title": "NIGMA GALAXY vs TEAM FALCONS - HIGHLIGHTS - The International 2026 | DOTA 2",
+     "channel": "PGL DOTA2",
+     "channel_url": "https://www.youtube.com/channel/UC7VWLs_Ivccq22rM2_xo0Rg",
+     "channel_handle": "@PGL_DOTA2",
+     "views": 226408,
+     "likes": 2022,
+     "uploaded": "2026-08-20",
+     "duration": 1935,
+     "thumb": "https://i.ytimg.com/vi/M4YL3N-Vozo/hqdefault.jpg",
+     "score": 12.189
+    },
+    {
+     "id": "iBdp-3P0BxU",
+     "title": "LOSER IS OUT! XTREME GAMING vs TEAM LIQUID - Official Highlights - BLAST SLAM IX Dota 2",
+     "channel": "BLAST SLAM Dota 2",
+     "channel_url": "https://www.youtube.com/channel/UCAvIC2XmBLLXFPdveirTrmw",
+     "channel_handle": "@BLASTDota",
+     "views": 214322,
+     "likes": 673,
      "comments": 40,
-     "uploaded": "2026-08-24",
-     "duration": 1221,
-     "thumb": "https://i.ytimg.com/vi/NVT-Iu8ZDxA/hqdefault.jpg",
+     "uploaded": "2026-11-24",
+     "duration": 2066,
+     "thumb": "https://i.ytimg.com/vi/iBdp-3P0BxU/hqdefault.jpg",
      "top_comment": {
-      "text": "Collapse axe juking vs 4 and killing one was OP",
-      "author": "@toniilievski3934",
-      "likes": 187
+      "text": "Wisper looks very good when he has a high networth. With micke and marline being extremely team oriented player I guess they could afford wisper being a greedy core.",
+      "author": "@Meolbwa",
+      "likes": 55
      },
-     "score": 11.87
-    },
-    {
-     "id": "DGNMZThxsN0",
-     "title": "Yatoro Drow Ranger - INTERNATIONAL 2026 - Dota 2 Pro Gameplay [Watch & Learn]",
-     "channel": "Dota 2 Pro Gameplay [Watch & Learn]",
-     "channel_url": "https://www.youtube.com/channel/UCwI9DhoGEziLUxTpK8H77jw",
-     "channel_handle": "@ProGameplayDota2",
-     "views": 132273,
-     "likes": 323,
-     "comments": 8,
-     "uploaded": "2026-08-28",
-     "duration": 3014,
-     "thumb": "https://i.ytimg.com/vi/DGNMZThxsN0/hqdefault.jpg",
-     "top_comment": {
-      "text": "Why is there a noob lost in the video on top right corner?",
-      "author": "@NanosoftRussia",
-      "likes": 6
-     },
-     "score": 10.637
+     "score": 12.189
     }
    ]
   },
@@ -1194,8 +1530,8 @@
    "id": "valorant",
    "name": "VALORANT",
    "short": "VALORANT",
-   "why": "Twitch #7 (39k avg)",
-   "twitch_rank": 7,
+   "why": "Twitch #10 (52k avg)",
+   "twitch_rank": 10,
    "queries": [
     "Valorant highlights",
     "Valorant best plays 2026",
@@ -1203,61 +1539,61 @@
    ],
    "videos": [
     {
-     "id": "X0_R1e-HSvA",
-     "title": "Iron to Radiant Speedrun (VALORANT WORLD RECORD)",
-     "channel": "root",
-     "channel_url": "https://www.youtube.com/channel/UCccICd2SaHTTHlFwwWOMXHQ",
-     "channel_handle": "@root7K",
-     "views": 6234317,
-     "likes": 128888,
+     "id": "E9-NRl_DmJM",
+     "title": "25 Peak VALORANT Plays from VCT 2026",
+     "channel": "VALORANT Champions Tour",
+     "channel_url": "https://www.youtube.com/channel/UCA1d3HFGFUmkKr2JIUA5Vlw",
+     "channel_handle": "@ValorantEsports",
+     "views": 658453,
+     "likes": 5575,
      "comments": 40,
-     "uploaded": "2022-11-05",
-     "duration": 901,
-     "thumb": "https://i.ytimg.com/vi/X0_R1e-HSvA/hqdefault.jpg",
+     "uploaded": "2026-12-01",
+     "duration": 887,
+     "thumb": "https://i.ytimg.com/vi/E9-NRl_DmJM/hqdefault.jpg",
      "top_comment": {
-      "text": "Feel bad for those players losing RR because of a Radiant level player in their lobbies",
-      "author": "@cyberyeet3829",
-      "likes": 17000
+      "text": "no lukxo feels criminal tbh",
+      "author": "@jahphrog68",
+      "likes": 408
      },
-     "score": 14.557
+     "score": 14.033
     },
     {
-     "id": "N1vGbSP8WO0",
-     "title": "Llevé a Chamber al Nivel 25 de Maestría... | Horcus Valorant Gameplay",
-     "channel": "Horcus",
-     "channel_url": "https://www.youtube.com/channel/UCedEX8328ZDU9Yn_PUge-ow",
-     "channel_handle": "@Horcus",
-     "views": 431982,
-     "likes": 6142,
+     "id": "kV9kmyTCnbc",
+     "title": "50 Greatest Moments of the VCT Partnership Era (2023-2026)",
+     "channel": "VALORANT Champions Tour",
+     "channel_url": "https://www.youtube.com/channel/UCA1d3HFGFUmkKr2JIUA5Vlw",
+     "channel_handle": "@ValorantEsports",
+     "views": 321352,
+     "likes": 4505,
      "comments": 40,
-     "uploaded": "2026-11-12",
-     "duration": 1792,
-     "thumb": "https://i.ytimg.com/vi/N1vGbSP8WO0/hqdefault.jpg",
+     "uploaded": "2026-12-04",
+     "duration": 1772,
+     "thumb": "https://i.ytimg.com/vi/kV9kmyTCnbc/hqdefault.jpg",
      "top_comment": {
-      "text": "damn bruv mine is only 22 cant get past that idk why finalyy i got 23",
-      "author": "@VIRAJ-233-t2j",
-      "likes": 84
+      "text": "2:26 and they added it too 💔",
+      "author": "@DivineEmperorYT_T",
+      "likes": 455
      },
-     "score": 13.964
+     "score": 13.754
     },
     {
-     "id": "7o6j6rgTM44",
-     "title": "Jynxzi's First Time Playing Valorant",
-     "channel": "Jynxzi",
-     "channel_url": "https://www.youtube.com/channel/UCjiXtODGCCulmhwypZAWSag",
-     "channel_handle": "@Jynxzi",
-     "views": 1204853,
-     "likes": 26916,
+     "id": "b5rLc5Z474I",
+     "title": "VALORANT Tips and Tricks to get you started as a Beginner!",
+     "channel": "Kyedae",
+     "channel_url": "https://www.youtube.com/channel/UCxjdy5n9BxX_6RTL8Dt_7pg",
+     "channel_handle": "@Kyedae",
+     "views": 769002,
+     "likes": 37097,
      "comments": 40,
-     "uploaded": "2026-03-18",
-     "duration": 3944,
-     "thumb": "https://i.ytimg.com/vi/7o6j6rgTM44/hqdefault.jpg",
+     "uploaded": "2024-07-21",
+     "duration": 977,
+     "thumb": "https://i.ytimg.com/vi/b5rLc5Z474I/hqdefault.jpg",
      "top_comment": {
-      "text": "Glad to see chunko trying new games before the terminal cancer got to him… fly high junky🕊️💔",
-      "author": "@TheRealZerkey",
-      "likes": 3500
+      "text": "have i been playing val for 3 years? yes. did i watch the whole video? yes. i love you kyedae! <3333",
+      "author": "@stephaniekeldeleon382",
+      "likes": 2300
      },
-     "score": 13.896
+     "score": 13.52
     },
     {
      "id": "mfBoy9PyqR8",
@@ -1265,8 +1601,8 @@
      "channel": "Rawzu",
      "channel_url": "https://www.youtube.com/channel/UCxFYJYPdSCrVSWvwaGnvP1Q",
      "channel_handle": "@Rawzu",
-     "views": 2590656,
-     "likes": 37842,
+     "views": 2619613,
+     "likes": 38000,
      "comments": 40,
      "uploaded": "2025-01-18",
      "duration": 1218,
@@ -1274,85 +1610,54 @@
      "top_comment": {
       "text": "2:07 best commentary ever",
       "author": "@2stormys",
-      "likes": 810
+      "likes": 814
      },
-     "score": 13.348
+     "score": 13.343
     },
     {
-     "id": "i1dA0EmosZQ",
-     "title": "What a 95% Headshot looks like in Valorant..",
-     "channel": "cero",
-     "channel_url": "https://www.youtube.com/channel/UCjhzabZOfMgpaQLNHKJVP3g",
-     "channel_handle": "@ceroqt",
-     "views": 359700,
-     "likes": 3336,
+     "id": "sxrSfF3Gh4Q",
+     "title": "I Tried Valorant (as a brand new player)",
+     "channel": "Swolabear",
+     "channel_url": "https://www.youtube.com/channel/UCiahNQ1YjzkVmM5ejJODbig",
+     "channel_handle": "@swolabear",
+     "views": 1864682,
+     "likes": 30371,
+     "uploaded": "2024-09-06",
+     "duration": 948,
+     "thumb": "https://i.ytimg.com/vi/sxrSfF3Gh4Q/hqdefault.jpg",
+     "score": 13.064
+    },
+    {
+     "id": "8sY5dVsB2Yk",
+     "title": "Winning on EVERY Agent in Valorant Speedrun",
+     "channel": "Brinx",
+     "channel_url": "https://www.youtube.com/channel/UCv--wAaTMEDJMBlF10ID5eA",
+     "channel_handle": "@BrinxHQ",
+     "views": 211926,
+     "likes": 3601,
      "comments": 40,
+     "uploaded": "2026-09-11",
+     "duration": 5679,
+     "thumb": "https://i.ytimg.com/vi/8sY5dVsB2Yk/hqdefault.jpg",
+     "top_comment": {
+      "text": "-leaves for a month -drops a 1.5 hour banger -refuses to elaborate -leaves",
+      "author": "@Aniech0727",
+      "likes": 487
+     },
+     "score": 12.791
+    },
+    {
+     "id": "97noMd8ukhI",
+     "title": "22 Minutes of Unbelievable Moments from LOUD in VCT Champions 2026",
+     "channel": "Valorant Repack",
+     "channel_url": "https://www.youtube.com/channel/UCDgVefIBjEjHuImh-wJU7HA",
+     "channel_handle": "@ValorantRepack",
+     "views": 203150,
+     "likes": 2447,
      "uploaded": "2026-10-19",
-     "duration": 513,
-     "thumb": "https://i.ytimg.com/vi/i1dA0EmosZQ/hqdefault.jpg",
-     "top_comment": {
-      "text": "5:55-6:06 Easily my favourite part. Most sastifying taps I've ever seen. Your aim is insane!",
-      "author": "@AmpChamp",
-      "likes": 9
-     },
-     "score": 13.279
-    },
-    {
-     "id": "Y_hQjo0GE6g",
-     "title": "Me LESIONO LA ESPALDA en el SOLOQ CHALLENGE... | Horcus Valorant Gameplay POV",
-     "channel": "Horcus",
-     "channel_url": "https://www.youtube.com/channel/UCedEX8328ZDU9Yn_PUge-ow",
-     "channel_handle": "@Horcus",
-     "views": 123698,
-     "likes": 2137,
-     "comments": 40,
-     "uploaded": "2026-11-29",
-     "duration": 2870,
-     "thumb": "https://i.ytimg.com/vi/Y_hQjo0GE6g/hqdefault.jpg",
-     "top_comment": {
-      "text": "there's something called being carryable, where even if you don't get kills, you give all the right utilities so the person can get kills and carry you, people aren't even that",
-      "author": "@Rampaq3",
-      "likes": 37
-     },
-     "score": 13.096
-    },
-    {
-     "id": "VJQ7MuLhSOY",
-     "title": "15 Memorable Plays From VALORANT Masters Santiago",
-     "channel": "VALORANT Champions Tour",
-     "channel_url": "https://www.youtube.com/channel/UCA1d3HFGFUmkKr2JIUA5Vlw",
-     "channel_handle": "@ValorantEsports",
-     "views": 493379,
-     "likes": 9634,
-     "comments": 40,
-     "uploaded": "2026-03-20",
-     "duration": 568,
-     "thumb": "https://i.ytimg.com/vi/VJQ7MuLhSOY/hqdefault.jpg",
-     "top_comment": {
-      "text": "9:13 “The gods of chaos have new favorite sons”",
-      "author": "@PMSuyeon",
-      "likes": 578
-     },
-     "score": 12.706
-    },
-    {
-     "id": "iS1LxNtJdG4",
-     "title": "THE POWER OF HUSH - Best Tricks & 200 IQ Outplays - VALORANT",
-     "channel": "VALORANT - Protatomonster",
-     "channel_url": "https://www.youtube.com/channel/UCdlvbGGgwfF97wlH7rC8Qng",
-     "channel_handle": "@VALORANTProtatomonster",
-     "views": 277188,
-     "likes": 1784,
-     "comments": 40,
-     "uploaded": "2026-10-28",
-     "duration": 856,
-     "thumb": "https://i.ytimg.com/vi/iS1LxNtJdG4/hqdefault.jpg",
-     "top_comment": {
-      "text": "Can't want for all my teammates to wanna be pro Hush mains and insta lock her and then throw my entire games",
-      "author": "@harshit233",
-      "likes": 71
-     },
-     "score": 12.67
+     "duration": 1375,
+     "thumb": "https://i.ytimg.com/vi/97noMd8ukhI/hqdefault.jpg",
+     "score": 12.597
     },
     {
      "id": "9PXwvugWN1I",
@@ -1360,8 +1665,8 @@
      "channel": "Alexander",
      "channel_url": "https://www.youtube.com/channel/UCgkF_1YL8_QOjeLzUegmczw",
      "channel_handle": "@alliksande",
-     "views": 261357,
-     "likes": 2671,
+     "views": 274255,
+     "likes": 2727,
      "comments": 40,
      "uploaded": "2026-09-27",
      "duration": 1663,
@@ -1369,436 +1674,47 @@
      "top_comment": {
       "text": "alternative title: i put myself in hell for 24 hours...",
       "author": "@ryanboyoxd1722",
-      "likes": 130
+      "likes": 131
      },
-     "score": 12.669
+     "score": 12.566
     },
     {
-     "id": "CvlTxVjutuI",
-     "title": "10 Minutes Of CRAZY Valorant Hospital FLICKS",
-     "channel": "floz",
-     "channel_url": "https://www.youtube.com/channel/UCR__OAQuh48hQb-XvHDB4-A",
-     "channel_handle": "@dailyfloz",
-     "views": 1817851,
-     "likes": 22629,
+     "id": "iS1LxNtJdG4",
+     "title": "THE POWER OF HUSH - Best Tricks & 200 IQ Outplays - VALORANT",
+     "channel": "VALORANT - Protatomonster",
+     "channel_url": "https://www.youtube.com/channel/UCdlvbGGgwfF97wlH7rC8Qng",
+     "channel_handle": "@VALORANTProtatomonster",
+     "views": 289995,
+     "likes": 1836,
      "comments": 40,
-     "uploaded": "2025-01-01",
-     "duration": 605,
-     "thumb": "https://i.ytimg.com/vi/CvlTxVjutuI/hqdefault.jpg",
+     "uploaded": "2026-10-28",
+     "duration": 856,
+     "thumb": "https://i.ytimg.com/vi/iS1LxNtJdG4/hqdefault.jpg",
      "top_comment": {
-      "text": "demon1's 1 frame flick and the reactions are what makes it the best imo",
-      "author": "@thedragongang1803",
-      "likes": 824
+      "text": "Can't want for all my teammates to wanna be pro Hush mains and insta lock her and then throw my entire games",
+      "author": "@harshit233",
+      "likes": 72
      },
-     "score": 12.652
-    }
-   ]
-  },
-  {
-   "id": "robrun",
-   "name": "ROB RUN",
-   "short": "ROB RUN",
-   "why": "Twitch #8 (38k avg)",
-   "twitch_rank": 8,
-   "queries": [
-    "ROB RUN gameplay",
-    "ROB RUN best moments",
-    "ROB RUN highlights"
-   ],
-   "videos": [
-    {
-     "id": "u-ENKgzFYLw",
-     "title": "My first time playing ROB RUN!",
-     "channel": "More Tfue",
-     "channel_url": "https://www.youtube.com/channel/UCe2lpBZkLtbI7lyRJeLgTNw",
-     "channel_handle": "@moretfue",
-     "views": 1124566,
-     "likes": 7561,
-     "comments": 40,
-     "uploaded": "2026-11-11",
-     "duration": 1217,
-     "thumb": "https://i.ytimg.com/vi/u-ENKgzFYLw/hqdefault.jpg",
-     "top_comment": {
-      "text": "I love that Tfue has become a mythical Raid Boss that only pops up when a good game is out. What a Legend!",
-      "author": "@TheLoVelySHOT",
-      "likes": 1000
-     },
-     "score": 14.483
+     "score": 12.556
     },
     {
-     "id": "QPWnr63h3SM",
-     "title": "How to get Rich Fast in ROB RUN!",
-     "channel": "More Tfue",
-     "channel_url": "https://www.youtube.com/channel/UCe2lpBZkLtbI7lyRJeLgTNw",
-     "channel_handle": "@moretfue",
-     "views": 1073865,
-     "likes": 6111,
+     "id": "CvdhKvQdCWk",
+     "title": "13 Minutes of Demon1 Smurfing in Radiant - VALORANT",
+     "channel": "Keizz",
+     "channel_url": "https://www.youtube.com/channel/UCSZN8yY8J1NsnwB9DeCc1Bw",
+     "channel_handle": "@1keizz",
+     "views": 408987,
+     "likes": 4594,
      "comments": 40,
-     "uploaded": "2026-11-17",
-     "duration": 1606,
-     "thumb": "https://i.ytimg.com/vi/QPWnr63h3SM/hqdefault.jpg",
+     "uploaded": "2026-07-23",
+     "duration": 782,
+     "thumb": "https://i.ytimg.com/vi/CvdhKvQdCWk/hqdefault.jpg",
      "top_comment": {
-      "text": "how to get rich: trio",
-      "author": "@ap3m",
-      "likes": 535
+      "text": "now my ass is thinking i can play like that",
+      "author": "@not_shan",
+      "likes": 347
      },
-     "score": 14.324
-    },
-    {
-     "id": "ng9MegvWb0s",
-     "title": "Risking It All For A Lambo | ROB RUN",
-     "channel": "TheBurntPeanut",
-     "channel_url": "https://www.youtube.com/channel/UCMNEVbszv8ZyvSXoTn3yhpQ",
-     "channel_handle": "@TheBurntPeanut",
-     "views": 1000644,
-     "likes": 6839,
-     "comments": 40,
-     "uploaded": "2026-11-13",
-     "duration": 2234,
-     "thumb": "https://i.ytimg.com/vi/ng9MegvWb0s/hqdefault.jpg",
-     "top_comment": {
-      "text": "The Streamer Awards really took \"No Nut November\" discrimination to a whole new level.",
-      "author": "@benkilpatrick3386",
-      "likes": 584
-     },
-     "score": 14.305
-    },
-    {
-     "id": "xTy8TrArqh4",
-     "title": "I Went From BROKE to KINGPIN as a SOLO - Rob Run",
-     "channel": "Welyn",
-     "channel_url": "https://www.youtube.com/channel/UCg4XK-l40KZD7fLi12pJ1YA",
-     "channel_handle": "@Welyn",
-     "views": 401831,
-     "likes": 5651,
-     "comments": 40,
-     "uploaded": "2026-11-24",
-     "duration": 2989,
-     "thumb": "https://i.ytimg.com/vi/xTy8TrArqh4/hqdefault.jpg",
-     "top_comment": {
-      "text": "the only rob run thumbnail in existence that isnt ai :face-fuchsia-tongue-out::face-pink-tears:",
-      "author": "@quorttt",
-      "likes": 505
-     },
-     "score": 14.155
-    },
-    {
-     "id": "4IhPA6a-1ss",
-     "title": "Rob Run is like GTA and Rust Had a Baby",
-     "channel": "WILDCAT",
-     "channel_url": "https://www.youtube.com/channel/UC-kOXc3gBwksVfmndSEz7jg",
-     "channel_handle": "@wildcat",
-     "views": 421341,
-     "likes": 6622,
-     "comments": 40,
-     "uploaded": "2026-11-16",
-     "duration": 2063,
-     "thumb": "https://i.ytimg.com/vi/4IhPA6a-1ss/hqdefault.jpg",
-     "top_comment": {
-      "text": "WE NEED MORE OF THIS PLEASE",
-      "author": "@daviddemonbreun345",
-      "likes": 345
-     },
-     "score": 14.087
-    },
-    {
-     "id": "6hc8jPWItWU",
-     "title": "FRESH OUT OF PRISON to $2,000,000 in 1 HOUR! SOLO PvP + LOOTING | ROB RUN",
-     "channel": "Domi - FPS",
-     "channel_url": "https://www.youtube.com/channel/UCoYEoQKqapEs9iMpQOxBCJQ",
-     "channel_handle": "@Domi-FPS",
-     "views": 464959,
-     "likes": 3897,
-     "comments": 40,
-     "uploaded": "2026-11-15",
-     "duration": 3329,
-     "thumb": "https://i.ytimg.com/vi/6hc8jPWItWU/hqdefault.jpg",
-     "top_comment": {
-      "text": "I have a glitch when I kill someone, then 14 other trios show up and annihilate me",
-      "author": "@Depth202",
-      "likes": 876
-     },
-     "score": 13.823
-    },
-    {
-     "id": "g3RO-y9TJbk",
-     "title": "How a SOLO Dominates a Fresh Wipe in ROB RUN",
-     "channel": "Gilby",
-     "channel_url": "https://www.youtube.com/channel/UCUjNauj7Mha109F8n5zsIXA",
-     "channel_handle": "@bgilbyy",
-     "views": 373084,
-     "likes": 3824,
-     "comments": 40,
-     "uploaded": "2026-11-20",
-     "duration": 2844,
-     "thumb": "https://i.ytimg.com/vi/g3RO-y9TJbk/hqdefault.jpg",
-     "top_comment": {
-      "text": "Finnaly gameplay where you go from beginning to end, every one just keeps resetting from beginning with unfinished story’s",
-      "author": "@kylefarias3040",
-      "likes": 43
-     },
-     "score": 13.771
-    },
-    {
-     "id": "pw4x9jjiwkI",
-     "title": "Rob Run The BEST Possible Start for NEW Players, Solo Only Best Money Farms and Investments",
-     "channel": "SwoleBenji",
-     "channel_url": "https://www.youtube.com/channel/UCxa1v9wVMmjYUhUfQOJxbzw",
-     "channel_handle": "@SwoleBenji",
-     "views": 672712,
-     "likes": 3554,
-     "comments": 40,
-     "uploaded": "2026-11-08",
-     "duration": 8121,
-     "thumb": "https://i.ytimg.com/vi/pw4x9jjiwkI/hqdefault.jpg",
-     "top_comment": {
-      "text": "I rarely comment on videos but this was a great guide for how early the game came out. Kudos.",
-      "author": "@Pullks",
-      "likes": 52
-     },
-     "score": 13.719
-    },
-    {
-     "id": "SUz5rjluY20",
-     "title": "How to Get RICH FAST in Rob Run! (Beginner Guide)",
-     "channel": "POACH",
-     "channel_url": "https://www.youtube.com/channel/UCDWoaOHyi74Yj0auKR0Nn2A",
-     "channel_handle": "@Poaches",
-     "views": 638995,
-     "likes": 3381,
-     "comments": 40,
-     "uploaded": "2026-11-10",
-     "duration": 1261,
-     "thumb": "https://i.ytimg.com/vi/SUz5rjluY20/hqdefault.jpg",
-     "top_comment": {
-      "text": "Sick game Thank you for the guide, I went from level 1 thug, to level 999 mafia boss!",
-      "author": "@Turd1nator",
-      "likes": 247
-     },
-     "score": 13.676
-    },
-    {
-     "id": "z4S5pXA-_OM",
-     "title": "The ONLY Guide You Will Ever Need For ROB RUN (SOLO)",
-     "channel": "BradQuackson",
-     "channel_url": "https://www.youtube.com/channel/UC8WB5V8NVcLOjHsxw-PY5IA",
-     "channel_handle": "@BradQuackson",
-     "views": 427540,
-     "likes": 2498,
-     "comments": 40,
-     "uploaded": "2026-11-15",
-     "duration": 1262,
-     "thumb": "https://i.ytimg.com/vi/z4S5pXA-_OM/hqdefault.jpg",
-     "top_comment": {
-      "text": "Bro skipped the ONLY part we actually needed a guide for LMAO. Show us how to survive with no gun, no house, and three stacked dudes chasing your ass",
-      "author": "@Raglarak",
-      "likes": 553
-     },
-     "score": 13.452
-    }
-   ]
-  },
-  {
-   "id": "fortnite",
-   "name": "Fortnite",
-   "short": "Fortnite",
-   "why": "Twitch #9 (34k avg)",
-   "twitch_rank": 9,
-   "queries": [
-    "Fortnite gameplay",
-    "Fortnite best moments 2026",
-    "Fortnite chapter"
-   ],
-   "videos": [
-    {
-     "id": "IBFXy5R_gzs",
-     "title": "Our FIRST LOOK At FORTNITE 2! (End of Chapters)",
-     "channel": "Top5Gaming",
-     "channel_url": "https://www.youtube.com/channel/UCYn6CZe5UGIyPe9WJb0pTrg",
-     "channel_handle": "@T5G",
-     "views": 2054337,
-     "likes": 22899,
-     "comments": 40,
-     "uploaded": "2026-11-28",
-     "duration": 706,
-     "thumb": "https://i.ytimg.com/vi/IBFXy5R_gzs/hqdefault.jpg",
-     "top_comment": {
-      "text": "bro fortnite 2 sounds like 2019 clickbait😭",
-      "author": "@basharattar2879",
-      "likes": 3600
-     },
-     "score": 15.76
-    },
-    {
-     "id": "ax4WsGrtCng",
-     "title": "The Next Era of Fortnite...",
-     "channel": "SypherPK",
-     "channel_url": "https://www.youtube.com/channel/UC_q5WZtFp36adwqhKpZzxwQ",
-     "channel_handle": "@SypherPK",
-     "views": 1511644,
-     "likes": 17100,
-     "comments": 40,
-     "uploaded": "2026-11-27",
-     "duration": 602,
-     "thumb": "https://i.ytimg.com/vi/ax4WsGrtCng/hqdefault.jpg",
-     "top_comment": {
-      "text": "Sypher genuinely makes a video like this every couple of months 😭💔",
-      "author": "@EmeraldWasTaken",
-      "likes": 1800
-     },
-     "score": 15.405
-    },
-    {
-     "id": "ZKWGn9dmG4Q",
-     "title": "Fortnite CHAPTER 8 IS IN TROUBLE..",
-     "channel": "Top5Gaming",
-     "channel_url": "https://www.youtube.com/channel/UCYn6CZe5UGIyPe9WJb0pTrg",
-     "channel_handle": "@T5G",
-     "views": 1294378,
-     "likes": 11379,
-     "comments": 40,
-     "uploaded": "2026-11-25",
-     "duration": 673,
-     "thumb": "https://i.ytimg.com/vi/ZKWGn9dmG4Q/hqdefault.jpg",
-     "top_comment": {
-      "text": "Community made skins would be cool to see in the crew packs as the monthly crew skins. And then later on they'd be added into the shop, but there'd be an extra style only available in the crew.",
-      "author": "@julle_456",
-      "likes": 423
-     },
-     "score": 15.018
-    },
-    {
-     "id": "Yzoh63GCKzg",
-     "title": "Fortnite Chapter 7: When More Became Less",
-     "channel": "Layo",
-     "channel_url": "https://www.youtube.com/channel/UCzCW6TAMS8UT7-xMRuRi4uA",
-     "channel_handle": "@Layo0",
-     "views": 159127,
-     "likes": 4126,
-     "comments": 40,
-     "uploaded": "2026-11-27",
-     "duration": 898,
-     "thumb": "https://i.ytimg.com/vi/Yzoh63GCKzg/hqdefault.jpg",
-     "top_comment": {
-      "text": "I hope chapter 8 addresses the time-to-kill issue plaguing BR, but knowing Epic, they will probably make a gun that would make the Cube-Rifle weep",
-      "author": "@eyedl8127",
-      "likes": 335
-     },
-     "score": 13.934
-    },
-    {
-     "id": "7zPT5czKVY4",
-     "title": "The Best Fortnite Chapter",
-     "channel": "SypherPK",
-     "channel_url": "https://www.youtube.com/channel/UC_q5WZtFp36adwqhKpZzxwQ",
-     "channel_handle": "@SypherPK",
-     "views": 346857,
-     "likes": 11537,
-     "comments": 40,
-     "uploaded": "2026-07-13",
-     "duration": 1232,
-     "thumb": "https://i.ytimg.com/vi/7zPT5czKVY4/hqdefault.jpg",
-     "top_comment": {
-      "text": "I miss chapter 4 to this day",
-      "author": "@joshshell210",
-      "likes": 466
-     },
-     "score": 13.873
-    },
-    {
-     "id": "7p5Sp7zPknQ",
-     "title": "Winning in *EVERY* Fortnite Chapter!",
-     "channel": "TG Plays",
-     "channel_url": "https://www.youtube.com/channel/UCqVCSWnuOSPm26orvNDTuWQ",
-     "channel_handle": "@TGplays",
-     "views": 5133137,
-     "likes": 36600,
-     "comments": 40,
-     "uploaded": "2024-02-11",
-     "duration": 4527,
-     "thumb": "https://i.ytimg.com/vi/7p5Sp7zPknQ/hqdefault.jpg",
-     "top_comment": {
-      "text": "Who else has their day brightened when TG Plays uploads👍",
-      "author": "@chicken",
-      "likes": 665
-     },
-     "score": 13.351
-    },
-    {
-     "id": "M2pyqnypx50",
-     "title": "55 Kill Solo Vs Squads Wins Gameplay Full Game (Fortnite Chapter 6 Season 3 Ps4 Controller)",
-     "channel": "KingJoe83",
-     "channel_url": "https://www.youtube.com/channel/UCEe2aqK4fgDYTOjkZvTvang",
-     "channel_handle": "@kingjoe83",
-     "views": 2714063,
-     "likes": 19117,
-     "comments": 40,
-     "uploaded": "2025-06-07",
-     "duration": 2413,
-     "thumb": "https://i.ytimg.com/vi/M2pyqnypx50/hqdefault.jpg",
-     "top_comment": {
-      "text": "Dude just dropped off 32 kills against like 20 squads well earned that victory crown brother😮🎉❤😎",
-      "author": "@Whitebetta",
-      "likes": 120
-     },
-     "score": 12.986
-    },
-    {
-     "id": "r2zKu9YHjj8",
-     "title": "Gold to Unreal Legends Solo SPEEDRUN.. (Fortnite Reload)",
-     "channel": "JCM",
-     "channel_url": "https://www.youtube.com/channel/UCSYRCVQs4ARY3NVg3HEy7sQ",
-     "channel_handle": "@JCMYT",
-     "views": 198054,
-     "likes": 1791,
-     "comments": 40,
-     "uploaded": "2026-11-16",
-     "duration": 2012,
-     "thumb": "https://i.ytimg.com/vi/r2zKu9YHjj8/hqdefault.jpg",
-     "top_comment": {
-      "text": "I love your videos so much and the goat is back",
-      "author": "@ZekeyKing",
-      "likes": 4
-     },
-     "score": 12.932
-    },
-    {
-     "id": "V74tHiRNXB0",
-     "title": "Every Fortnite Pro's BEST Clip...",
-     "channel": "FNCS Pickaxe",
-     "channel_url": "https://www.youtube.com/channel/UCeo9RiHNVKAOCeIbnaiBawg",
-     "channel_handle": "@FNCSPickaxe",
-     "views": 244182,
-     "likes": 1946,
-     "comments": 40,
-     "uploaded": "2026-11-17",
-     "duration": 683,
-     "thumb": "https://i.ytimg.com/vi/V74tHiRNXB0/hqdefault.jpg",
-     "top_comment": {
-      "text": "yeah that Marius clip is the best of all time",
-      "author": "@SP2SP2SP2",
-      "likes": 40
-     },
-     "score": 12.916
-    },
-    {
-     "id": "3x8kzLP1aJo",
-     "title": "Fortnite 2: Battle Pass Trailer",
-     "channel": "Coldside",
-     "channel_url": "https://www.youtube.com/channel/UC3dzLwZqGs5WVqBZZQMwy6Q",
-     "channel_handle": "@coldside",
-     "views": 116430,
-     "likes": 1506,
-     "comments": 40,
-     "uploaded": "2026-11-28",
-     "duration": 695,
-     "thumb": "https://i.ytimg.com/vi/3x8kzLP1aJo/hqdefault.jpg",
-     "top_comment": {
-      "text": "Battle stars are coming back!",
-      "author": "@AaronMartinez-g1w",
-      "likes": 29
-     },
-     "score": 12.908
+     "score": 12.538
     }
    ]
   },
@@ -1806,8 +1722,8 @@
    "id": "gtav",
    "name": "Grand Theft Auto V",
    "short": "GTA V",
-   "why": "Twitch #10 (31k avg)",
-   "twitch_rank": 10,
+   "why": "Twitch #11 (51k avg)",
+   "twitch_rank": 11,
    "queries": [
     "GTA 5 gameplay",
     "GTA V best moments",
@@ -1815,61 +1731,138 @@
    ],
    "videos": [
     {
-     "id": "2LySmj8f24U",
-     "title": "GTA 6 vs. GTA 5 | Ultimate Comparison 🔥 PART 2",
-     "channel": "ENXGMA",
-     "channel_url": "https://www.youtube.com/channel/UCFTjC8OaMv_kP5frj9UU1Rw",
-     "channel_handle": "@ENXGMA_YT",
-     "views": 1600498,
-     "likes": 23841,
+     "id": "tsPSBLX1GPg",
+     "title": "What Happens If You Get 10 Stars in GTA 5? (Epic Cop Battle)",
+     "channel": "Madd Carl",
+     "channel_url": "https://www.youtube.com/channel/UCiLXzfmM3rI3fCfrg71ySow",
+     "channel_handle": "@MaddCarl1",
+     "views": 41942409,
+     "likes": 762567,
      "comments": 40,
-     "uploaded": "2026-11-20",
-     "duration": 659,
-     "thumb": "https://i.ytimg.com/vi/2LySmj8f24U/hqdefault.jpg",
+     "uploaded": "2019-03-30",
+     "duration": 662,
+     "thumb": "https://i.ytimg.com/vi/tsPSBLX1GPg/hqdefault.jpg",
      "top_comment": {
-      "text": "Bro got content for 5 years🥀",
-      "author": "@debapombhattacharjee4278",
-      "likes": 5800
+      "text": "The fact all this started from dropping a coffee cup 😂😂😂",
+      "author": "@mobilegoon10",
+      "likes": 6900
      },
-     "score": 15.668
+     "score": 16.37
     },
     {
-     "id": "fJplxe0BjJY",
-     "title": "Playing GTA 5 Without Breaking Any Laws",
-     "channel": "hxsain",
-     "channel_url": "https://www.youtube.com/channel/UCZfTWLrTkaoZoSx5fkrAPJA",
-     "channel_handle": "@hxsain",
-     "views": 731306,
-     "likes": 29913,
-     "comments": 40,
-     "uploaded": "2026-08-14",
-     "duration": 2815,
-     "thumb": "https://i.ytimg.com/vi/fJplxe0BjJY/hqdefault.jpg",
-     "top_comment": {
-      "text": "GTA just got even crazier",
-      "author": "@icycol",
-      "likes": 3500
-     },
-     "score": 15.234
+     "id": "qSPd2PXAW6k",
+     "title": "GTA 5 WINS: BEST MOMENTS EVER! (GTA 5 Stunts, GTA 5 Funny Moments Compilation)",
+     "channel": "Prestige Clips",
+     "channel_url": "https://www.youtube.com/channel/UCC-uu-OqgYEx52KYQ-nJLRw",
+     "channel_handle": "@PrestigeClips",
+     "views": 45799265,
+     "likes": 482733,
+     "uploaded": "2016-02-06",
+     "duration": 1209,
+     "thumb": "https://i.ytimg.com/vi/qSPd2PXAW6k/hqdefault.jpg",
+     "score": 15.998
     },
     {
-     "id": "d7s6leB-jEY",
-     "title": "The One Last Drive in GTA 5..",
+     "id": "Vom5ya5cbQY",
+     "title": "GTA 5 But Water Rises Every Second..",
      "channel": "Caylus  ",
      "channel_url": "https://www.youtube.com/channel/UCVAYy7_zddIx6USjXscV9Vg",
      "channel_handle": "@Caylus",
-     "views": 850710,
-     "likes": 14758,
+     "views": 4164550,
+     "likes": 39511,
+     "comments": 40,
+     "uploaded": "2026-10-14",
+     "duration": 915,
+     "thumb": "https://i.ytimg.com/vi/Vom5ya5cbQY/hqdefault.jpg",
+     "top_comment": {
+      "text": "Feels like 2020 again✌️🥹",
+      "author": "@BalticFerries",
+      "likes": 2200
+     },
+     "score": 15.719
+    },
+    {
+     "id": "2qGZp_Lkbc4",
+     "title": "GTA 6 vs GTA 5 - ULTIMATE Comparison! Attention to Detail & Graphics! 4K",
+     "channel": "GameV",
+     "channel_url": "https://www.youtube.com/channel/UCAvRtPIFFbnfLHswfRS6zhQ",
+     "channel_handle": "@GameV",
+     "views": 2210249,
+     "likes": 14772,
      "comments": 40,
      "uploaded": "2026-11-18",
-     "duration": 1016,
-     "thumb": "https://i.ytimg.com/vi/d7s6leB-jEY/hqdefault.jpg",
+     "duration": 535,
+     "thumb": "https://i.ytimg.com/vi/2qGZp_Lkbc4/hqdefault.jpg",
      "top_comment": {
-      "text": "This is how much Caylus will miss GTA 5 👇",
-      "author": "@sowardpapiya",
-      "likes": 453
+      "text": "Now GTA 5 looks like GTA:San Andreas.😅",
+      "author": "@starlord911",
+      "likes": 5700
      },
      "score": 15.204
+    },
+    {
+     "id": "JKOiX2OIFbQ",
+     "title": "GTA VI vs GTA V - Physics and Details Comparison",
+     "channel": "Betaz",
+     "channel_url": "https://www.youtube.com/channel/UCKPSFSj6zxubJkg-kOgyzgg",
+     "channel_handle": "@betaz_official",
+     "views": 2042881,
+     "likes": 15508,
+     "uploaded": "2026-11-19",
+     "duration": 568,
+     "thumb": "https://i.ytimg.com/vi/JKOiX2OIFbQ/hqdefault.jpg",
+     "score": 15.193
+    },
+    {
+     "id": "jWid8_nbPkg",
+     "title": "BEST OF 2022 GTA 5 THUG LIFE: Funny Moments (GTA 5 Fails & Epic Wins)",
+     "channel": "RedSimba",
+     "channel_url": "https://www.youtube.com/channel/UCg9o_55ekDsbqeVtornCQ_w",
+     "channel_handle": "@RedSimba",
+     "views": 36452182,
+     "likes": 158421,
+     "comments": 40,
+     "uploaded": "2022-12-31",
+     "duration": 991,
+     "thumb": "https://i.ytimg.com/vi/jWid8_nbPkg/hqdefault.jpg",
+     "top_comment": {
+      "text": "People who watched on 2018 on moms phone",
+      "author": "@Hhhhhhhhhhhhhhhjjjj",
+      "likes": 386
+     },
+     "score": 14.901
+    },
+    {
+     "id": "ZTKFrzn1lA0",
+     "title": "BEST OF 2022 GTA 5 THUG LIFE: Funny Moments (GTA 5 Epic Wins & Fails)",
+     "channel": "Millstar",
+     "channel_url": "https://www.youtube.com/channel/UCppFW2afZyDC4LKzLw6vSjg",
+     "channel_handle": "@Millstar",
+     "views": 29682157,
+     "likes": 133451,
+     "comments": 40,
+     "uploaded": "2021-12-28",
+     "duration": 1221,
+     "thumb": "https://i.ytimg.com/vi/ZTKFrzn1lA0/hqdefault.jpg",
+     "top_comment": {
+      "text": "Only ogs would remember watching this in 2020 for the sounds and trick shots",
+      "author": "@Warlock_0222",
+      "likes": 173
+     },
+     "score": 14.69
+    },
+    {
+     "id": "KnqoEBV7ye8",
+     "title": "Trevor's Got Some BAD Things Planned... [GTA V Story Ep. 2/5]",
+     "channel": "Joe Bart Games",
+     "channel_url": "https://www.youtube.com/channel/UCeBPTBz1oRnsWsUBnKNNKNw",
+     "channel_handle": "@JoeBartGames",
+     "views": 1655994,
+     "likes": 13826,
+     "uploaded": "2026-10-22",
+     "duration": 12859,
+     "thumb": "https://i.ytimg.com/vi/KnqoEBV7ye8/hqdefault.jpg",
+     "score": 14.642
     },
     {
      "id": "xv3wFGGeIsI",
@@ -1877,8 +1870,8 @@
      "channel": "MKIceAndFire",
      "channel_url": "https://www.youtube.com/channel/UC1bwliGvJogr7cWK0nT2Eag",
      "channel_handle": "@MKIceAndFire",
-     "views": 12119089,
-     "likes": 108891,
+     "views": 12579453,
+     "likes": 111468,
      "comments": 40,
      "uploaded": "2023-12-05",
      "duration": 62735,
@@ -1886,327 +1879,221 @@
      "top_comment": {
       "text": "Imagine this dude play gta for 17 hours and forget to start record",
       "author": "@CraftyCube_Official",
-      "likes": 11000
+      "likes": 12000
      },
-     "score": 14.489
+     "score": 14.515
     },
     {
-     "id": "u9Ak0a715jQ",
-     "title": "PLAYING GTA V UNTIL I BEAT IT DAY 1",
-     "channel": "Jynxzi",
-     "channel_url": "https://www.youtube.com/channel/UCjiXtODGCCulmhwypZAWSag",
-     "channel_handle": "@Jynxzi",
-     "views": 1530855,
-     "likes": 24185,
+     "id": "sLOGRtOaGEo",
+     "title": "TOP 200 THUG LIFE MOMENTS IN GTA 5 (BEST OF GTA 5 THUG LIFE 2021)",
+     "channel": "Prestige Clips",
+     "channel_url": "https://www.youtube.com/channel/UCC-uu-OqgYEx52KYQ-nJLRw",
+     "channel_handle": "@PrestigeClips",
+     "views": 20056326,
+     "likes": 99853,
      "comments": 40,
-     "uploaded": "2026-07-20",
-     "duration": 20749,
-     "thumb": "https://i.ytimg.com/vi/u9Ak0a715jQ/hqdefault.jpg",
+     "uploaded": "2021-12-11",
+     "duration": 2523,
+     "thumb": "https://i.ytimg.com/vi/sLOGRtOaGEo/hqdefault.jpg",
      "top_comment": {
-      "text": "Jynxzi driving like extra emily lmfao Edit: just now checking this comment holy likes 😭😭😭lowkey forgot about it",
-      "author": "@gxneghxst",
-      "likes": 1100
+      "text": "Bro I remember watching these videos when I was younger, this takes me back",
+      "author": "@Quandelion_Dingelton_V",
+      "likes": 1600
      },
-     "score": 14.437
-    },
-    {
-     "id": "WyUdpgHxk7I",
-     "title": "Opening An Illegal Dealership In GTA 5 RP",
-     "channel": "Treyten",
-     "channel_url": "https://www.youtube.com/channel/UCk9xNdmgY8im4RDCops9YYw",
-     "channel_handle": "@Treyten.",
-     "views": 851651,
-     "likes": 11568,
-     "comments": 40,
-     "uploaded": "2026-10-15",
-     "duration": 4524,
-     "thumb": "https://i.ytimg.com/vi/WyUdpgHxk7I/hqdefault.jpg",
-     "top_comment": {
-      "text": "I love supporting small creators!",
-      "author": "@callhimmitch5832",
-      "likes": 369
-     },
-     "score": 14.432
-    },
-    {
-     "id": "MX8wnu3xXeM",
-     "title": "Kai Cenat Beats GTA 5!",
-     "channel": "Kai Cenat Live",
-     "channel_url": "https://www.youtube.com/channel/UCvCfpQXRXdJdL07pzTIA6Cw",
-     "channel_handle": "@KaiCenatLive",
-     "views": 1200377,
-     "likes": 7359,
-     "comments": 40,
-     "uploaded": "2026-11-11",
-     "duration": 3775,
-     "thumb": "https://i.ytimg.com/vi/MX8wnu3xXeM/hqdefault.jpg",
-     "top_comment": {
-      "text": "GTA 6 is really 8 days apart from us",
-      "author": "@dhruvraj8353",
-      "likes": 248
-     },
-     "score": 14.429
-    },
-    {
-     "id": "R2iXM57_S9Q",
-     "title": "Grand Theft Auto 5 Gameplay Walkthrough Part 2 - Repossession (GTA 5)",
-     "channel": "theRadBrad",
-     "channel_url": "https://www.youtube.com/channel/UCpqXJOEqGS-TCnazcHCo0rA",
-     "channel_handle": "@theRadBrad",
-     "views": 5161023,
-     "likes": 93596,
-     "comments": 40,
-     "uploaded": "2013-09-17",
-     "duration": 858,
-     "thumb": "https://i.ytimg.com/vi/R2iXM57_S9Q/hqdefault.jpg",
-     "top_comment": {
-      "text": "the black characters in this game are hilarious lmao",
-      "author": "@TheFunkPhantom",
-      "likes": 903
-     },
-     "score": 14.263
-    },
-    {
-     "id": "zaiywEWdcoU",
-     "title": "GTA 5 - Best Missions! (TOP 5)",
-     "channel": "Madd Trevor",
-     "channel_url": "https://www.youtube.com/channel/UC56nLb00cLwLY6afw6JaLlQ",
-     "channel_handle": "@MaddTrevor",
-     "views": 9707560,
-     "likes": 92846,
-     "comments": 40,
-     "uploaded": "2020-02-23",
-     "duration": 2061,
-     "thumb": "https://i.ytimg.com/vi/zaiywEWdcoU/hqdefault.jpg",
-     "top_comment": {
-      "text": "I could replay this game a hundred times and still not get bored of it",
-      "author": "@zremmy",
-      "likes": 718
-     },
-     "score": 14.1
-    },
-    {
-     "id": "cmP9XOfXTM4",
-     "title": "Grand Theft Auto V (FULL GAME)",
-     "channel": "MoistCr1TiKaL Gaming",
-     "channel_url": "https://www.youtube.com/channel/UCxfr3b8IuHSzu22UHnAvHWg",
-     "channel_handle": "@MoistCr1TiKaLGamingOfficial",
-     "views": 1120852,
-     "likes": 9456,
-     "comments": 40,
-     "uploaded": "2026-09-04",
-     "duration": 61657,
-     "thumb": "https://i.ytimg.com/vi/cmP9XOfXTM4/hqdefault.jpg",
-     "top_comment": {
-      "text": "Crazy, you really do realize how much the music adds to the experience when it's gone.",
-      "author": "@k00l98",
-      "likes": 2300
-     },
-     "score": 13.987
+     "score": 14.362
     }
    ]
   },
   {
-   "id": "minecraft",
-   "name": "Minecraft",
-   "short": "Minecraft",
-   "why": "Twitch #12 (26k avg; #10 among games)",
+   "id": "robrun",
+   "name": "ROB RUN",
+   "short": "ROB RUN",
+   "why": "Twitch #12 (42k avg) · Steam most played #5 · Steam weekly top sellers #3",
    "twitch_rank": 12,
+   "steam_rank": 5,
    "queries": [
-    "Minecraft gameplay",
-    "Minecraft best moments 2026",
-    "Minecraft highlights"
+    "ROB RUN gameplay",
+    "ROB RUN best moments",
+    "ROB RUN highlights"
    ],
    "videos": [
     {
-     "id": "PyLGTmWz37U",
-     "title": "I Found My 13 Year Old Minecraft World",
-     "channel": "MrBeast Gaming",
-     "channel_url": "https://www.youtube.com/channel/UCIPPMRA040LQr5QPyJEbmXA",
-     "channel_handle": "@MrBeastGaming",
-     "views": 63259103,
-     "likes": 775273,
+     "id": "QPWnr63h3SM",
+     "title": "How to get Rich Fast in ROB RUN!",
+     "channel": "More Tfue",
+     "channel_url": "https://www.youtube.com/channel/UCe2lpBZkLtbI7lyRJeLgTNw",
+     "channel_handle": "@moretfue",
+     "views": 1337601,
+     "likes": 7351,
      "comments": 40,
-     "uploaded": "2026-09-26",
-     "duration": 979,
-     "thumb": "https://i.ytimg.com/vi/PyLGTmWz37U/hqdefault.jpg",
+     "uploaded": "2026-11-17",
+     "duration": 1606,
+     "thumb": "https://i.ytimg.com/vi/QPWnr63h3SM/hqdefault.jpg",
      "top_comment": {
-      "text": "Over 13 Years... and the nostalgia still hits 😭",
-      "author": "@Drywest",
-      "likes": 7300
+      "text": "how to get rich: trio",
+      "author": "@ap3m",
+      "likes": 624
      },
-     "score": 18.766
+     "score": 14.36
     },
     {
-     "id": "qqOxkuO3ip0",
-     "title": "Minecraft Speedrunner VS 5 Hunters REMATCH",
-     "channel": "Dream",
-     "channel_url": "https://www.youtube.com/channel/UCTkXRDQl0luXxVQrRQvWS6w",
-     "channel_handle": "@dream",
-     "views": 149921296,
-     "likes": 5324387,
+     "id": "xTy8TrArqh4",
+     "title": "I Went From BROKE to KINGPIN as a SOLO - Rob Run",
+     "channel": "Welyn",
+     "channel_url": "https://www.youtube.com/channel/UCg4XK-l40KZD7fLi12pJ1YA",
+     "channel_handle": "@Welyn",
+     "views": 672121,
+     "likes": 7928,
      "comments": 40,
-     "uploaded": "2021-07-08",
-     "duration": 2571,
-     "thumb": "https://i.ytimg.com/vi/qqOxkuO3ip0/hqdefault.jpg",
-     "top_comment": {
-      "text": "The amount of times Dream refuses to die like that one kid in dodgeball",
-      "author": "@ShortHax",
-      "likes": 55000
-     },
-     "score": 18.735
-    },
-    {
-     "id": "g22Z__ShvVY",
-     "title": "Minecraft Speedrunner VS 6 Hunters FINALE",
-     "channel": "Dream",
-     "channel_url": "https://www.youtube.com/channel/UCTkXRDQl0luXxVQrRQvWS6w",
-     "channel_handle": "@dream",
-     "views": 15547742,
-     "likes": 495597,
-     "comments": 40,
-     "uploaded": "2026-10-20",
+     "uploaded": "2026-11-24",
      "duration": 2989,
-     "thumb": "https://i.ytimg.com/vi/g22Z__ShvVY/hqdefault.jpg",
+     "thumb": "https://i.ytimg.com/vi/xTy8TrArqh4/hqdefault.jpg",
      "top_comment": {
-      "text": "Controversy or no, real or not, this series is one of the most entertaining and rewatchable on YouTube period. IMHO. Make more!",
-      "author": "@IAmUnleashed1",
-      "likes": 52000
+      "text": "the only rob run thumbnail in existence that isnt ai :face-fuchsia-tongue-out::face-pink-tears:",
+      "author": "@quorttt",
+      "likes": 732
      },
-     "score": 18.595
+     "score": 14.357
     },
     {
-     "id": "bHxLy6Qza3M",
-     "title": "10,000 Player Minecraft War: Nether VS Overworld",
-     "channel": "Parrot",
-     "channel_url": "https://www.youtube.com/channel/UCPLMPHT-d8GZOqL_AHJFdQQ",
-     "channel_handle": "@ParrotX2",
-     "views": 30786728,
-     "likes": 345558,
+     "id": "u-ENKgzFYLw",
+     "title": "My first time playing ROB RUN!",
+     "channel": "More Tfue",
+     "channel_url": "https://www.youtube.com/channel/UCe2lpBZkLtbI7lyRJeLgTNw",
+     "channel_handle": "@moretfue",
+     "views": 1158116,
+     "likes": 7723,
      "comments": 40,
-     "uploaded": "2026-11-01",
-     "duration": 14398,
-     "thumb": "https://i.ytimg.com/vi/bHxLy6Qza3M/hqdefault.jpg",
+     "uploaded": "2026-11-11",
+     "duration": 1217,
+     "thumb": "https://i.ytimg.com/vi/u-ENKgzFYLw/hqdefault.jpg",
      "top_comment": {
-      "text": "“parrot what did you have for lunch?” “it’s kind of a long story”",
-      "author": "@Mystxries1",
-      "likes": 15000
+      "text": "I love that Tfue has become a mythical Raid Boss that only pops up when a good game is out. What a Legend!",
+      "author": "@TheLoVelySHOT",
+      "likes": 1100
      },
-     "score": 18.543
+     "score": 14.35
     },
     {
-     "id": "5F5MKI_jXJw",
-     "title": "I Survived 100 Days In Realistic Minecraft",
-     "channel": "MrBeast Gaming",
-     "channel_url": "https://www.youtube.com/channel/UCIPPMRA040LQr5QPyJEbmXA",
-     "channel_handle": "@MrBeastGaming",
-     "views": 108965321,
-     "likes": 1170701,
+     "id": "ng9MegvWb0s",
+     "title": "Risking It All For A Lambo | ROB RUN",
+     "channel": "TheBurntPeanut",
+     "channel_url": "https://www.youtube.com/channel/UCMNEVbszv8ZyvSXoTn3yhpQ",
+     "channel_handle": "@TheBurntPeanut",
+     "views": 1048800,
+     "likes": 7153,
      "comments": 40,
-     "uploaded": "2026-06-06",
-     "duration": 1608,
-     "thumb": "https://i.ytimg.com/vi/5F5MKI_jXJw/hqdefault.jpg",
+     "uploaded": "2026-11-13",
+     "duration": 2234,
+     "thumb": "https://i.ytimg.com/vi/ng9MegvWb0s/hqdefault.jpg",
      "top_comment": {
-      "text": "Darius’s dedication to learn and help is probably the best part of this whole video",
-      "author": "@BigMagicJohnJohn",
-      "likes": 31000
+      "text": "The Streamer Awards really took \"No Nut November\" discrimination to a whole new level.",
+      "author": "@benkilpatrick3386",
+      "likes": 597
      },
-     "score": 18.362
+     "score": 14.193
     },
     {
-     "id": "704g8FYV2ZY",
-     "title": "The Funniest Minecraft Video Ever",
-     "channel": "TommyInnit",
-     "channel_url": "https://www.youtube.com/channel/UC5p_l5ZeB_wGjO_yDXwiqvw",
-     "channel_handle": "@TommyInnit",
-     "views": 22582767,
-     "likes": 912607,
-     "comments": 40,
-     "uploaded": "2020-09-01",
-     "duration": 1079,
-     "thumb": "https://i.ytimg.com/vi/704g8FYV2ZY/hqdefault.jpg",
-     "top_comment": {
-      "text": "Dream in canon: A narcissistic psychopath Dream in general: Funni",
-      "author": "@DannyTheTwerp",
-      "likes": 8800
-     },
-     "score": 16.9
+     "id": "g3RO-y9TJbk",
+     "title": "How a SOLO Dominates a Fresh Wipe in ROB RUN",
+     "channel": "Gilby",
+     "channel_url": "https://www.youtube.com/channel/UCUjNauj7Mha109F8n5zsIXA",
+     "channel_handle": "@bgilbyy",
+     "views": 529558,
+     "likes": 5167,
+     "uploaded": "2026-11-20",
+     "duration": 2844,
+     "thumb": "https://i.ytimg.com/vi/g3RO-y9TJbk/hqdefault.jpg",
+     "score": 13.925
     },
     {
-     "id": "8RqPs324X28",
-     "title": "stabbing famous youtubers in minecraft for $10,000",
-     "channel": "Technoblade",
-     "channel_url": "https://www.youtube.com/channel/UCFAiFyGs6oDiF1Nf-rRJpZA",
-     "channel_handle": "@Technoblade",
-     "views": 25731937,
-     "likes": 574790,
+     "id": "nZdaOoRhpIw",
+     "title": "Speedrunning Tier 3 In Rob Run From $0 (SOLO)",
+     "channel": "BradQuackson",
+     "channel_url": "https://www.youtube.com/channel/UC8WB5V8NVcLOjHsxw-PY5IA",
+     "channel_handle": "@BradQuackson",
+     "views": 368568,
+     "likes": 3590,
      "comments": 40,
-     "uploaded": "2019-06-29",
-     "duration": 1913,
-     "thumb": "https://i.ytimg.com/vi/8RqPs324X28/hqdefault.jpg",
+     "uploaded": "2026-12-01",
+     "duration": 2987,
+     "thumb": "https://i.ytimg.com/vi/nZdaOoRhpIw/hqdefault.jpg",
      "top_comment": {
-      "text": "I am from the future and Technoblade will get the PIG rank permanently",
-      "author": "@TapL",
-      "likes": 85000
+      "text": "Cheating obviously and playing it like he’s not",
+      "author": "@DirtyDale1775",
+      "likes": 74
      },
-     "score": 16.194
+     "score": 13.77
     },
     {
-     "id": "D7hmj_cT-Qk",
-     "title": "I Got Trained By the World's Best Minecraft Player",
-     "channel": "FlameFrags",
-     "channel_url": "https://www.youtube.com/channel/UCvYPobTo42NM36X7VC4dLhA",
-     "channel_handle": "@FlameFragsMC",
-     "views": 5923491,
-     "likes": 177709,
+     "id": "6hc8jPWItWU",
+     "title": "FRESH OUT OF PRISON to $2,000,000 in 1 HOUR! SOLO PvP + LOOTING | ROB RUN",
+     "channel": "Domi - FPS",
+     "channel_url": "https://www.youtube.com/channel/UCoYEoQKqapEs9iMpQOxBCJQ",
+     "channel_handle": "@Domi-FPS",
+     "views": 513877,
+     "likes": 4162,
      "comments": 40,
-     "uploaded": "2026-01-20",
-     "duration": 3160,
-     "thumb": "https://i.ytimg.com/vi/D7hmj_cT-Qk/hqdefault.jpg",
+     "uploaded": "2026-11-15",
+     "duration": 3329,
+     "thumb": "https://i.ytimg.com/vi/6hc8jPWItWU/hqdefault.jpg",
      "top_comment": {
-      "text": "Flame posting AGAIN before wemmbu 😔💔💔",
-      "author": "@LailaMineCraft",
-      "likes": 23000
+      "text": "I have a glitch when I kill someone, then 14 other trios show up and annihilate me",
+      "author": "@Depth202",
+      "likes": 955
      },
-     "score": 15.947
+     "score": 13.741
     },
     {
-     "id": "yUX7zYyM03g",
-     "title": "100 Days in the Amazon Rainforest in REALISTIC Minecraft",
-     "channel": "Forge Labs",
-     "channel_url": "https://www.youtube.com/channel/UCiSVf-UpLC9rRjAT1qRTW0g",
-     "channel_handle": "@ForgeLabs",
-     "views": 10000052,
-     "likes": 119736,
-     "comments": 40,
-     "uploaded": "2026-05-16",
-     "duration": 12295,
-     "thumb": "https://i.ytimg.com/vi/yUX7zYyM03g/hqdefault.jpg",
-     "top_comment": {
-      "text": "Hear me out...an Appalachian Mountains mod. You can do your survival stuff, the caves and old mines, and all the Appalachian folk lore for horror mods. 👀",
-      "author": "@ZwoodsRacing",
-      "likes": 17000
-     },
-     "score": 15.798
+     "id": "pw4x9jjiwkI",
+     "title": "Rob Run The BEST Possible Start for NEW Players, Solo Only Best Money Farms and Investments",
+     "channel": "SwoleBenji",
+     "channel_url": "https://www.youtube.com/channel/UCxa1v9wVMmjYUhUfQOJxbzw",
+     "channel_handle": "@SwoleBenji",
+     "views": 829319,
+     "likes": 3774,
+     "uploaded": "2026-11-08",
+     "duration": 8121,
+     "thumb": "https://i.ytimg.com/vi/pw4x9jjiwkI/hqdefault.jpg",
+     "score": 13.673
     },
     {
-     "id": "QnExqs4K-34",
-     "title": "Minecraft Speedrunner VS 100 Minecraft Hunters",
-     "channel": "Daquavis",
-     "channel_url": "https://www.youtube.com/channel/UCmUKewwuQJY2k2sw6lLTZmA",
-     "channel_handle": "@DaquavisMC",
-     "views": 8531575,
-     "likes": 170127,
+     "id": "SUz5rjluY20",
+     "title": "How to Get RICH FAST in Rob Run! (Beginner Guide)",
+     "channel": "POACH",
+     "channel_url": "https://www.youtube.com/channel/UCDWoaOHyi74Yj0auKR0Nn2A",
+     "channel_handle": "@Poaches",
+     "views": 688602,
+     "likes": 3563,
      "comments": 40,
-     "uploaded": "2025-08-23",
-     "duration": 1960,
-     "thumb": "https://i.ytimg.com/vi/QnExqs4K-34/hqdefault.jpg",
+     "uploaded": "2026-11-10",
+     "duration": 1261,
+     "thumb": "https://i.ytimg.com/vi/SUz5rjluY20/hqdefault.jpg",
      "top_comment": {
-      "text": "As someone who was in this video, I can confirm it was 200% real and there was absolutely NO script.",
-      "author": "@JudeLoSasso",
-      "likes": 16000
+      "text": "Sick game Thank you for the guide, I went from level 1 thug, to level 999 mafia boss!",
+      "author": "@Turd1nator",
+      "likes": 251
      },
-     "score": 15.34
+     "score": 13.58
+    },
+    {
+     "id": "z4S5pXA-_OM",
+     "title": "The ONLY Guide You Will Ever Need For ROB RUN (SOLO)",
+     "channel": "BradQuackson",
+     "channel_url": "https://www.youtube.com/channel/UC8WB5V8NVcLOjHsxw-PY5IA",
+     "channel_handle": "@BradQuackson",
+     "views": 459382,
+     "likes": 2665,
+     "comments": 40,
+     "uploaded": "2026-11-15",
+     "duration": 1262,
+     "thumb": "https://i.ytimg.com/vi/z4S5pXA-_OM/hqdefault.jpg",
+     "top_comment": {
+      "text": "Bro skipped the ONLY part we actually needed a guide for LMAO. Show us how to survive with no gun, no house, and three stacked dudes chasing your ass",
+      "author": "@Raglarak",
+      "likes": 588
+     },
+     "score": 13.362
     }
    ]
   }
@@ -2215,19 +2102,19 @@
   {
    "name": "TwitchTracker: most watched games on Twitch, last 7 days",
    "url": "https://twitchtracker.com/games",
-   "checked": "2026-11-30"
+   "checked": "2026-12-14"
   },
   {
-   "name": "Steam Weekly Top Sellers (current week)",
+   "name": "Steam Weekly Top Sellers (week of Dec 1-8, 2026)",
    "url": "https://store.steampowered.com/charts/topsellers/global/",
-   "checked": "2026-11-30"
+   "checked": "2026-12-14"
   },
   {
    "name": "Steam Most Played",
    "url": "https://store.steampowered.com/charts/mostplayed",
-   "checked": "2026-11-30"
+   "checked": "2026-12-14"
   }
  ],
- "generated": "2026-11-30T13:08:26Z",
+ "generated": "2026-12-14T12:54:27Z",
  "method": "yt-dlp search + metadata; Shorts (<2 min), live/upcoming, reuploads, spam and off-topic titles removed; ranked by log(views), log(likes), like/view ratio, comment count and recency; max 2 videos per channel; top comment = most-liked clean top-level comment from YouTube's \"Top comments\" sort."
 }

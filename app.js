@@ -13,6 +13,25 @@
   };
   const fmtDate = iso => iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'}) : '';
   let DATA = null, active = 'all', query = '';
+  // GoatCounter analytics. Events are queued until count.js is ready; if it is blocked
+  // (ad blocker, offline) nothing breaks and the queue is dropped after ~30 s.
+  const gcQueue = []; let gcTimer = null, gcTries = 0;
+  const gcReady = () => !!(window.goatcounter && typeof window.goatcounter.count === 'function');
+  function gcFlush() {
+    try {
+      if (gcReady()) { while (gcQueue.length) window.goatcounter.count(gcQueue.shift()); gcTimer && clearInterval(gcTimer); gcTimer = null; return; }
+    } catch (e) {}
+    if (++gcTries > 60) { gcQueue.length = 0; clearInterval(gcTimer); gcTimer = null; }
+  }
+  function track(name, title) {
+    try {
+      const ev = {path: name, title: title || name, event: true};
+      if (gcReady()) { window.goatcounter.count(ev); return; }
+      gcQueue.push(ev);
+      if (!gcTimer) gcTimer = setInterval(gcFlush, 500);
+    } catch (e) {}
+  }
+  const gameSlug = g => (g && g.id) || 'channel';
   const SITE = 'https://hklohar.github.io/gamerxtube/';
   const SHARE_TEXT = 'GamerXTube: the 10 best YouTube videos for every trending game, ranked by views, likes and top comments';
   const twitchRank = g => {
@@ -126,6 +145,7 @@
     btn.querySelectorAll('img,.play,.dur,.pos,.tag').forEach(e => e.hidden = true);
     btn.classList.add('on');
     btn.appendChild(f);
+    try { const hit = DATA && findVideo(id); if (hit) track(`video/${gameSlug(hit.g)}/${id}`, hit.v.title); } catch (e) {}
     if (location.hash !== '#v=' + id) history.replaceState(null, '', '#v=' + encodeURIComponent(id));
   }
 
@@ -165,13 +185,18 @@
     $('#shareReddit').href = `https://www.reddit.com/submit?url=${u}&title=${encodeURIComponent('GamerXTube: the 10 best YouTube videos for every trending game')}`;
     $('#shareWA').href = `https://wa.me/?text=${encodeURIComponent(SHARE_TEXT + ' ' + SITE)}`;
     $('#shareFB').href = `https://www.facebook.com/sharer/sharer.php?u=${u}`;
-    if (navigator.share) { const n = $('#shareNative'); n.hidden = false; n.addEventListener('click', () => share({title: 'GamerXTube', text: SHARE_TEXT, url: SITE})); }
-    $('#shareCopy').addEventListener('click', () => copy(SITE));
+    if (navigator.share) { const n = $('#shareNative'); n.hidden = false; n.addEventListener('click', () => { track('share/native'); share({title: 'GamerXTube', text: SHARE_TEXT, url: SITE}); }); }
+    $('#shareCopy').addEventListener('click', () => { track('share/copy'); copy(SITE); });
+    [['#shareX', 'x'], ['#shareReddit', 'reddit'], ['#shareWA', 'whatsapp'], ['#shareFB', 'facebook']].forEach(([sel, m]) => {
+      const el = $(sel); if (el) el.addEventListener('click', () => track('share/' + m));
+    });
   }
 
   document.addEventListener('click', e => {
+    const ch = e.target.closest('#hero a');
+    if (ch && /youtube\.com\/@ps5gameplaystation453/i.test(ch.href)) track('channel/click', 'GamingStation channel');
     const vs = e.target.closest('.vshare');
-    if (vs) { const hit = findVideo(vs.dataset.id); share({title: hit ? hit.v.title + ' · GamerXTube' : 'GamerXTube', text: hit ? `${hit.v.title} (${hit.v.channel})` : SHARE_TEXT, url: vlink(vs.dataset.id)}); return; }
+    if (vs) { track('share/video', 'Share video ' + vs.dataset.id); const hit = findVideo(vs.dataset.id); share({title: hit ? hit.v.title + ' · GamerXTube' : 'GamerXTube', text: hit ? `${hit.v.title} (${hit.v.channel})` : SHARE_TEXT, url: vlink(vs.dataset.id)}); return; }
     const p = e.target.closest('.player');
     if (p && !p.classList.contains('on')) { e.preventDefault(); play(p); return; }
     const c = e.target.closest('.chip');
@@ -179,6 +204,7 @@
       active = c.dataset.g;
       document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === c)));
       c.scrollIntoView({inline: 'center', block: 'nearest', behavior: 'smooth'});
+      track('game/' + active, c.textContent.trim());
       render();
       const top = $('#chips').offsetTop - 50;
       if (window.scrollY > top) window.scrollTo({top, behavior: 'smooth'});

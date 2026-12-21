@@ -24,40 +24,43 @@ CHANNEL = 'https://www.youtube.com/@ps5gameplaystation453'
 PER_GAME = 10
 WORKERS = 6
 
-# Trending games (chosen 2026-12-14). Sources: TwitchTracker most watched games, last 7 days (twitchtracker.com/games;
-# non-game categories like Just Chatting and The Game Awards skipped) and Steam Weekly Top Sellers (week of Dec 1-8, 2026,
+# Trending games (chosen 2026-12-21). Sources: TwitchTracker most watched games, last 7 days (twitchtracker.com/games;
+# non-game categories like Just Chatting, IRL and Special Events skipped) and Steam Weekly Top Sellers (week of Dec 8-15, 2026,
 # the latest published) (store.steampowered.com/charts/topsellers/global/) + Steam Most Played.
 # Ranks are TwitchTracker's overall chart positions (including non-game categories).
 GAMES = [
-    {'id': 'gta6', 'name': 'Grand Theft Auto VI', 'short': 'GTA VI', 'why': 'Twitch #2 (95k avg viewers, last 7 days; #1 among games)',
-     'queries': ['GTA 6 gameplay', 'GTA VI best moments', 'GTA 6 highlights'], 'match': [r'gta ?(6|vi)\b', r'grand theft auto (6|vi)\b']},
-    {'id': 'poe2', 'name': 'Path of Exile 2', 'short': 'PoE 2', 'why': 'Twitch #3 (94k avg) · Steam most played #4',
+    {'id': 'poe2', 'name': 'Path of Exile 2', 'short': 'PoE 2', 'why': 'Twitch #2 (93k avg viewers, last 7 days; #1 among games) · Steam weekly top sellers #1 · Steam most played #4',
      'queries': ['Path of Exile 2 gameplay', 'Path of Exile 2 best builds 2026', 'Path of Exile 2 highlights'], 'match': [r'path of exile 2', r'\bpoe ?2\b'],
      'exclude': r'cinematic|\bsong\b|soundtrack|trailer reaction'},
-    {'id': 'cs2', 'name': 'Counter-Strike 2', 'short': 'CS2', 'why': 'Twitch #4 (94k avg) · Steam most played #1',
-     'queries': ['Counter-Strike 2 highlights', 'CS2 best plays 2026', 'CS2 gameplay'], 'match': [r'counter[- ]?strike', r'\bcs2\b', r'\bcs ?go\b', r'\bcs\b']},
-    {'id': 'wow', 'name': 'World of Warcraft', 'short': 'WoW', 'why': 'Twitch #5 (87k avg)',
+    {'id': 'gtav', 'name': 'Grand Theft Auto V', 'short': 'GTA V', 'why': 'Twitch #3 (84k avg) · Steam most played #16 · Steam weekly top sellers #14',
+     'queries': ['GTA 5 gameplay', 'GTA V best moments', 'GTA 5 RP 2026'], 'match': [r'\bgta\b', r'grand theft auto'],
+     'exclude': r'^(?!.*(?:gta\s*(?:5|v)\b|grand theft auto\s*(?:5|v)\b)).*(?:gta\s*(?:6|vi)\b|grand theft auto\s*(?:6|vi)\b)|gta\s*(?:6|vi)\b.*\bvs\.?\b|\bvs\.?\b.*gta\s*(?:6|vi)\b|compilation|thug life|best of 20\d\d|top \d+ |funny moments|best moments ever',
+     'min_upload': '20250101'},
+    {'id': 'gta6', 'name': 'Grand Theft Auto VI', 'short': 'GTA VI', 'why': 'Twitch #4 (64k avg)',
+     'queries': ['GTA 6 gameplay', 'GTA VI best moments', 'GTA 6 highlights'], 'match': [r'gta ?(6|vi)\b', r'grand theft auto (6|vi)\b']},
+    {'id': 'wow', 'name': 'World of Warcraft', 'short': 'WoW', 'why': 'Twitch #5 (63k avg)',
      'queries': ['World of Warcraft gameplay', 'World of Warcraft best moments 2026', 'World of Warcraft raid'], 'match': [r'world of warcraft', r'\bwow\b'],
-     'exclude': r'wow!|\bwow\b (so|that|what)|mobile'},
-    {'id': 'lol', 'name': 'League of Legends', 'short': 'LoL', 'why': 'Twitch #6 (77k avg)',
+     'exclude': r'wow!|\bwow\b (so|that|what)|mobile|cinematic',
+     'min_upload': '20250601'},
+    {'id': 'lol', 'name': 'League of Legends', 'short': 'LoL', 'why': 'Twitch #6 (62k avg)',
      'queries': ['League of Legends gameplay', 'League of Legends best plays 2026', 'League of Legends highlights'], 'match': [r'league of legends', r'\blol\b', r'\bworlds\b', r'\blck\b', r'faker'],
      'exclude': r'wild rift|music video|\bft\.|cinematic|\bsong\b|arcane'},
-    {'id': 'fortnite', 'name': 'Fortnite', 'short': 'Fortnite', 'why': 'Twitch #8 (58k avg)',
-     'queries': ['Fortnite gameplay', 'Fortnite best moments 2026', 'Fortnite chapter'], 'match': [r'fortnite']},
-    {'id': 'dota2', 'name': 'Dota 2', 'short': 'Dota 2', 'why': 'Twitch #9 (55k avg) · Steam most played #3',
-     'queries': ['Dota 2 highlights', 'Dota 2 best plays 2026', 'Dota 2 gameplay'], 'match': [r'\bdota\b']},
-    {'id': 'valorant', 'name': 'VALORANT', 'short': 'VALORANT', 'why': 'Twitch #10 (52k avg)',
+    {'id': 'fortnite', 'name': 'Fortnite', 'short': 'Fortnite', 'why': 'Twitch #7 (52k avg)',
+     'queries': ['Fortnite gameplay', 'Fortnite best moments 2026', 'Fortnite chapter'], 'match': [r'fortnite'],
+     'min_upload': '20250601'},
+    {'id': 'cs2', 'name': 'Counter-Strike 2', 'short': 'CS2', 'why': 'Twitch #8 (50k avg; category "Counter-Strike") · Steam most played #1 · Steam weekly top sellers #3',
+     'queries': ['Counter-Strike 2 highlights', 'CS2 best plays 2026', 'CS2 gameplay'], 'match': [r'counter[- ]?strike', r'\bcs2\b', r'\bcs ?go\b', r'\bcs\b']},
+    {'id': 'valorant', 'name': 'VALORANT', 'short': 'VALORANT', 'why': 'Twitch #9 (46k avg)',
      'queries': ['Valorant highlights', 'Valorant best plays 2026', 'Valorant gameplay'], 'match': [r'valorant', r'\bvct\b']},
-    {'id': 'gtav', 'name': 'Grand Theft Auto V', 'short': 'GTA V', 'why': 'Twitch #11 (51k avg)',
-     'queries': ['GTA 5 gameplay', 'GTA V best moments', 'GTA 5 RP 2026'], 'match': [r'\bgta\b', r'grand theft auto'],
-     'exclude': r'^(?!.*(?:gta\s*(?:5|v)\b|grand theft auto\s*(?:5|v)\b)).*(?:gta\s*(?:6|vi)\b|grand theft auto\s*(?:6|vi)\b)'},
-    {'id': 'robrun', 'name': 'ROB RUN', 'short': 'ROB RUN', 'why': 'Twitch #12 (42k avg) · Steam most played #5 · Steam weekly top sellers #3',
+    {'id': 'dota2', 'name': 'Dota 2', 'short': 'Dota 2', 'why': 'Twitch #10 (41k avg) · Steam most played #3 · Steam weekly top sellers #5',
+     'queries': ['Dota 2 highlights', 'Dota 2 best plays 2026', 'Dota 2 gameplay'], 'match': [r'\bdota\b']},
+    {'id': 'robrun', 'name': 'ROB RUN', 'short': 'ROB RUN', 'why': 'Twitch #12 (36k avg) · Steam most played #5 · Steam weekly top sellers #7',
      'queries': ['ROB RUN gameplay', 'ROB RUN best moments', 'ROB RUN highlights'], 'match': [r'rob ?run']},
 ]
 TRENDING_SOURCES = [
-    {'name': 'TwitchTracker: most watched games on Twitch, last 7 days', 'url': 'https://twitchtracker.com/games', 'checked': '2026-12-14'},
-    {'name': 'Steam Weekly Top Sellers (week of Dec 1-8, 2026)', 'url': 'https://store.steampowered.com/charts/topsellers/global/', 'checked': '2026-12-14'},
-    {'name': 'Steam Most Played', 'url': 'https://store.steampowered.com/charts/mostplayed', 'checked': '2026-12-14'},
+    {'name': 'TwitchTracker: most watched games on Twitch, last 7 days', 'url': 'https://twitchtracker.com/games', 'checked': '2026-12-21'},
+    {'name': 'Steam Weekly Top Sellers (week of Dec 8-15, 2026)', 'url': 'https://store.steampowered.com/charts/topsellers/global/', 'checked': '2026-12-21'},
+    {'name': 'Steam Most Played', 'url': 'https://store.steampowered.com/charts/mostplayed', 'checked': '2026-12-21'},
 ]
 
 TWITCH_RE = re.compile(r'Twitch\s*#(\d+)', re.I)
@@ -199,6 +202,9 @@ def is_ok_candidate(e, game):
         return False
     if game.get('exclude') and re.search(game['exclude'], t, re.I):
         return False
+    up = e.get('upload_date')
+    if game.get('min_upload') and up and up < game['min_upload']:   # optional per-game freshness cutoff
+        return False
     return any(re.search(p, t, re.I) for p in game['match'])
 
 
@@ -215,6 +221,10 @@ def curate(game):
         infos = [i for i in ex.map(lambda e: full(e['id']), pool) if i]
     good = []
     for i in infos:
+        if game.get('min_upload') and (i.get('upload_date') or '99999999') < game['min_upload']:
+            continue
+        if game.get('exclude') and re.search(game['exclude'], i.get('title') or '', re.I):
+            continue
         if (i.get('duration') or 0) < 120 or i.get('was_live') and (i.get('duration') or 0) > 6 * 3600:
             continue
         if SPAM.search(i.get('title') or '') or SPAM.search((i.get('description') or '')[:300]) and 'reupload' in (i.get('description') or '').lower():
@@ -268,6 +278,9 @@ def channel():
     with ThreadPoolExecutor(WORKERS) as ex:
         infos = [i for i in ex.map(lambda v: full(v, comments=True), ids) if i]
     vids = [video_record(i) for i in infos]
+    subs = res.get('channel_follower_count')
+    if subs is None:   # the flat channel listing sometimes omits it; take it from a video's metadata
+        subs = next((i.get('channel_follower_count') for i in infos if i.get('channel_follower_count') is not None), None)
     for v in vids:
         v['tag'] = []
         if v['id'] in [e['id'] for e in latest]:
@@ -276,7 +289,7 @@ def channel():
             v['tag'].append('popular')
     return {
         'name': res.get('channel') or res.get('uploader'), 'handle': res.get('uploader_id'), 'url': CHANNEL,
-        'channel_id': res.get('channel_id'), 'subscribers': res.get('channel_follower_count'),
+        'channel_id': res.get('channel_id'), 'subscribers': subs,
         'avatar': avatar, 'description': (res.get('description') or '').strip().split('\n')[0][:160] or None,
         'videos': vids,
     }
